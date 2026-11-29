@@ -4,17 +4,17 @@
     <title>Follow Builders — Podcasts</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI podcasts tracked by follow-builders</description>
-    <lastBuildDate>Sat, 28 Nov 2026 06:27:42 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 29 Nov 2026 06:28:18 +0000</lastBuildDate>
     <item>
-      <title>[Latent Space] Inside the AI Training Data Market — Gabe Greenberg, G2i</title>
-      <link>https://www.youtube.com/@LatentSpacePod</link>
-      <guid isPermaLink="true">https://www.youtube.com/@LatentSpacePod</guid>
-      <description>But if you make them too hard, they become evals. [laughs] Right? Uh, and if you make them too easy, they're, they're worthless.
+      <title>[Latent Space] How Clay Builds GTM Agents — Jeff Barg, Head of AI</title>
+      <link>https://www.youtube.com/watch?v=qjPcaZf_plo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=qjPcaZf_plo</guid>
+      <description>We have a, a company data set of 40 million companies. You can imagine just asking a question like, "Is this customer a good fit for my product or service?"
 
-So you need to make them just hard enough that they're a few steps away from what the model can do today, so they're trainable, and efficiently trainable. [upbeat music] Okay, we're here at AIE Code.
+And you could run that across every company in the world, and it comes out to, I think, around 1,500 bucks. Our users hate our model selector. I think most, most customers, like, don't wanna see it.
 
-First podcast of the day, uh, with Gabe Greenberg, CEO of G2I. Glad to be here. Always a pleasure. Uh, this is the first ever co-organized conference between AIE with a ...</description>
-      <pubDate>Fri, 27 Nov 2026 22:19:18 +0000</pubDate>
+Like, they're upset when they see it. We explicitly don't want our agent to be markedly better than just using Clay and CloudCode. We were doi...</description>
+      <pubDate>Thu, 26 Nov 2026 22:44:44 +0000</pubDate>
     </item>
   </channel>
 </rss>
