@@ -4,18 +4,19 @@
     <title>Follow Builders — Podcasts</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI podcasts tracked by follow-builders</description>
-    <lastBuildDate>Tue, 01 Dec 2026 06:41:02 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 06:39:34 +0000</lastBuildDate>
     <item>
-      <title>[Latent Space] 🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research</title>
-      <link>https://www.youtube.com/watch?v=wxGF8K5Yk-0</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=wxGF8K5Yk-0</guid>
-      <description>So you can go brain dead, right? And, you know, this happens, like people fall in some ice and, you know, like their brain will basically stop having any electrical activity for several minutes.
+      <title>[Latent Space] How Gemini 4 Put Google DeepMind Back at the Frontier — Melvin Johnson &amp;amp; Omar Sanseviero</title>
+      <link>https://www.youtube.com/watch?v=RxhG9QCs7bI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=RxhG9QCs7bI</guid>
+      <description>Like, uh, benchmarks are getting saturated every couple of weeks now.
 
-But then they're revived in some fortunate cases, right? And they're basically the same person.
+So we have 100,000 people ready to tune for the models, uh, via Antigravity, and it's- Behavior is even more important because the models are trying to cheat and deceive in many interesting ways.
 
-You know, this is kind of a very extreme experiment which tells you, okay, I mean, the state of the brain is obviously super important. That's again, what it's doing, is it's generating electrical activity.
-...</description>
-      <pubDate>Mon, 30 Nov 2026 18:51:36 +0000</pubDate>
+So you really need to think about how you align the models and how you teach them to be honest. Today we're continuing our series of podcasts recorded at AIE Code, uh, which has gone super well.
+
+I mean, s- some of the talks are the...</description>
+      <pubDate>Tue, 01 Dec 2026 20:18:12 +0000</pubDate>
     </item>
   </channel>
 </rss>
