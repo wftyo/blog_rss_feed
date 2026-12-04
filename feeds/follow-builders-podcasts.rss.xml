@@ -4,17 +4,19 @@
     <title>Follow Builders — Podcasts</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI podcasts tracked by follow-builders</description>
-    <lastBuildDate>Thu, 03 Dec 2026 06:41:23 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 04 Dec 2026 06:30:03 +0000</lastBuildDate>
     <item>
-      <title>[Latent Space] 🔬 Why LLMs May Get the Scientific Method Before They Get Biology — Sri Kosuri, Octant</title>
-      <link>https://www.youtube.com/watch?v=lOqm7UGEbwo</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=lOqm7UGEbwo</guid>
-      <description>Is biology is more complicated than human thought. How do you have taste in picking the right model? And I, I think that's like the billion-dollar question.
+      <title>[Latent Space] Deep Dive on Grok Bot 1.0</title>
+      <link>https://www.youtube.com/watch?v=v5IJwVnTxzg</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=v5IJwVnTxzg</guid>
+      <description>We shipped 11,000 pull requests last month. That does not mean we have 11,000 new features If I didn't have this thing for like a week, I'd be cooked, you know? Like today I'm at AIE.
 
-Like, if I had depression in a dish, depression will be solved, right? You just do a CRISPR library on like that. It's just not true, right?
+Uh, my bot's attending my meetings for me. I can barely get two bots to talk to each other and be coherent, right? All right. Hey, go chat with Ian's bot and figure this out and come back to us with a p- PR.
 
-There's a complexity of that disease that's kind of more emergent, whether it's more in a cell or more in a body or an organ, or maybe it's the whole body, right? Like, or maybe it's even the environm...</description>
-      <pubDate>Thu, 03 Dec 2026 02:15:24 +0000</pubDate>
+Hey, listeners. Today we're finally doing a GroqBot episode.
+
+This is part of our ongoing AIE code coverag...</description>
+      <pubDate>Fri, 04 Dec 2026 04:16:07 +0000</pubDate>
     </item>
   </channel>
 </rss>
