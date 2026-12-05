@@ -4,19 +4,17 @@
     <title>Follow Builders — Podcasts</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI podcasts tracked by follow-builders</description>
-    <lastBuildDate>Fri, 04 Dec 2026 06:30:03 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 05 Dec 2026 06:27:51 +0000</lastBuildDate>
     <item>
-      <title>[Latent Space] Deep Dive on Grok Bot 1.0</title>
-      <link>https://www.youtube.com/watch?v=v5IJwVnTxzg</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=v5IJwVnTxzg</guid>
-      <description>We shipped 11,000 pull requests last month. That does not mean we have 11,000 new features If I didn't have this thing for like a week, I'd be cooked, you know? Like today I'm at AIE.
+      <title>[Latent Space] Inside Ode with Anthropic's $1.5B AI Services Bet | Eddie Siegel &amp;amp; Hugh Wimberly</title>
+      <link>https://www.youtube.com/watch?v=KpqDOP3YoTo</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=KpqDOP3YoTo</guid>
+      <description>Ultimately, what we decided is we wanted to build the biggest possible business. We think we're living in a moment now where you can actually build a trillion-dollar services business.
 
-Uh, my bot's attending my meetings for me. I can barely get two bots to talk to each other and be coherent, right? All right. Hey, go chat with Ian's bot and figure this out and come back to us with a p- PR.
+The legacy services business had a team of 30-something people in there, and when they left off, they delivered the source code in Microsoft Word. And then we operated for, like, two and a half years in obscurity.
 
-Hey, listeners. Today we're finally doing a GroqBot episode.
-
-This is part of our ongoing AIE code coverag...</description>
-      <pubDate>Fri, 04 Dec 2026 04:16:07 +0000</pubDate>
+[laughs] Like, we were kicking ass the entire time, and nobody knew it except for the people that w...</description>
+      <pubDate>Fri, 04 Dec 2026 19:38:29 +0000</pubDate>
     </item>
   </channel>
 </rss>
