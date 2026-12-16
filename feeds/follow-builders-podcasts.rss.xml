@@ -4,14 +4,19 @@
     <title>Follow Builders — Podcasts</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI podcasts tracked by follow-builders</description>
-    <lastBuildDate>Tue, 15 Dec 2026 06:36:13 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 06:26:50 +0000</lastBuildDate>
     <item>
-      <title>[Unsupervised Learning] Ep 99: What’s Next for AI Training Data: Synthetic Data, RL &amp;amp; Owning Your Model</title>
-      <link>https://www.youtube.com/watch?v=dL4GstJ-s-Y</link>
-      <guid isPermaLink="true">https://www.youtube.com/watch?v=dL4GstJ-s-Y</guid>
-      <description>Speaker 1 | 00:00 - 00:22
-I would definitely say Ilya is generally right, but I do think he's he's been pretty wrong on this one. I think one big part is that the importance of synthetic data as a way to break through the data wall. That's obviously been a really critical aspect of this and has changed things pretty dynamically. But frankly, there's actually a core premise that he had there, which is that we had exhausted the entire public Internet, and there was only one Internet, and there was...</description>
-      <pubDate>Mon, 14 Dec 2026 13:55:09 +0000</pubDate>
+      <title>[Latent Space] How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest</title>
+      <link>https://www.youtube.com/@LatentSpacePod</link>
+      <guid isPermaLink="true">https://www.youtube.com/@LatentSpacePod</guid>
+      <description>Hey everyone, we're back from NeurIPS, and it was a whole whirlwind of discussing all the top research of the year.
+
+You've-- many of you tuned in to our AlphaHive, uh, Top one hundred Papers episode, and thanks for all the positive feedback.
+
+One of the big takeaways is something I'm showing on screen now, that people are taking away that Harbor is the de facto standard for agent evals.
+
+This is for someone who doesn't work for Harbor, and you know if you've been listening to the pod for a whil...</description>
+      <pubDate>Tue, 15 Dec 2026 21:51:03 +0000</pubDate>
     </item>
   </channel>
 </rss>
