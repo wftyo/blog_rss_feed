@@ -4,12 +4,16 @@
     <title>Follow Builders — X/Twitter</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI builders' latest tweets, curated by follow-builders</description>
-    <lastBuildDate>Wed, 16 Dec 2026 06:26:44 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 06:27:19 +0000</lastBuildDate>
     <item>
-      <title>Swyx (@swyx): excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXS...</title>
-      <link>https://x.com/swyx/status/2132969891343090109</link>
-      <guid isPermaLink="true">https://x.com/swyx/status/2132969891343090109</guid>
-      <description>excited to cover the rise of TerminalBench, Harbor, and now @ManifestHQ on the pod! https://t.co/CXSQDLsWfV https://t.co/WWKJT1rIR1
+      <title>Swyx (@swyx): just caught one of the weird bot accounts on our youtube leaking their prompt
+
+why do people do this...</title>
+      <link>https://x.com/swyx/status/2133250191809712613</link>
+      <guid isPermaLink="true">https://x.com/swyx/status/2133250191809712613</guid>
+      <description>just caught one of the weird bot accounts on our youtube leaking their prompt
+
+why do people do this? https://t.co/6Kr97NXVmK
 
 Bio: achieve ambition with intentionality, intensity, integrity &amp; insanity.
 
@@ -19,381 +23,425 @@ affiliations:
 - @temporalio
 - @aidotengineer
 - @latentspacepod
-❤️ 56  🔁 1</description>
-      <pubDate>Tue, 15 Dec 2026 22:43:45 +0000</pubDate>
+❤️ 112  🔁 1</description>
+      <pubDate>Wed, 16 Dec 2026 17:17:34 +0000</pubDate>
     </item>
     <item>
-      <title>Josh Woodward (@joshwoodward): Fixed two bugs overnight while holding at &amp;lt;50% rollout, ramping up full speed now, thanks for the...</title>
-      <link>https://x.com/joshwoodward/status/2133035614996185445</link>
-      <guid isPermaLink="true">https://x.com/joshwoodward/status/2133035614996185445</guid>
-      <description>Fixed two bugs overnight while holding at &amp;lt;50% rollout, ramping up full speed now, thanks for the patience! https://t.co/6p6wAOOOOA https://t.co/IG3owFBj08
+      <title>Josh Woodward (@joshwoodward): Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it ...</title>
+      <link>https://x.com/joshwoodward/status/2133435077417943283</link>
+      <guid isPermaLink="true">https://x.com/joshwoodward/status/2133435077417943283</guid>
+      <description>Yesterday, people got access to the Gemini agent and immediately started asking for a way to set it as the default because they loved it so much. Less than 24 hrs later, your wish is delivered! Enjoy! https://t.co/ijNA16ptBA
 
 Bio: VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio
-❤️ 336  🔁 11</description>
-      <pubDate>Wed, 16 Dec 2026 03:04:55 +0000</pubDate>
+❤️ 272  🔁 11</description>
+      <pubDate>Thu, 17 Dec 2026 05:32:14 +0000</pubDate>
     </item>
     <item>
-      <title>Josh Woodward (@joshwoodward): 🎉 Now rolling out: Gemini Decision 2
-
-Don’t duct-tape custom classifiers and slow LLMs just to grade...</title>
-      <link>https://x.com/joshwoodward/status/2132967719947633087</link>
-      <guid isPermaLink="true">https://x.com/joshwoodward/status/2132967719947633087</guid>
-      <description>🎉 Now rolling out: Gemini Decision 2
-
-Don’t duct-tape custom classifiers and slow LLMs just to grade text, audio, or PDFs. Gemini Decision 2 does it in one pass across 256K multimodal context, is now #1 on the Artificial Analysis Decision Index, and charges $0.10 for input and $0 for output. Build with it using the Gemini API, look for gemini-decision-2.
-
-What’s new:
-- SOTA decision model
-- much faster (143 ms median)
-- better accuracy
+      <title>Josh Woodward (@joshwoodward): Yay! https://t.co/PnSP4zGU1y</title>
+      <link>https://x.com/joshwoodward/status/2133398421965017184</link>
+      <guid isPermaLink="true">https://x.com/joshwoodward/status/2133398421965017184</guid>
+      <description>Yay! https://t.co/PnSP4zGU1y
 
 Bio: VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio
-❤️ 427  🔁 15</description>
-      <pubDate>Tue, 15 Dec 2026 22:35:07 +0000</pubDate>
+❤️ 141  🔁 1</description>
+      <pubDate>Thu, 17 Dec 2026 03:06:35 +0000</pubDate>
     </item>
     <item>
-      <title>Josh Woodward (@joshwoodward): 🎉 Now rolling out: Lyria 4 (“Nano Banana for music”)
+      <title>Josh Woodward (@joshwoodward): 🎉 Now rolling out: Immersive Audio Overviews in Notebook
 
-Lyria 4 evolves music generation into co-produ...</title>
-      <link>https://x.com/joshwoodward/status/2132899782121365980</link>
-      <guid isPermaLink="true">https://x.com/joshwoodward/status/2132899782121365980</guid>
-      <description>🎉 Now rolling out: Lyria 4 (“Nano Banana for music”)
+Our biggest upgrade yet to our original po...</title>
+      <link>https://x.com/joshwoodward/status/2133262953063534669</link>
+      <guid isPermaLink="true">https://x.com/joshwoodward/status/2133262953063534669</guid>
+      <description>🎉 Now rolling out: Immersive Audio Overviews in Notebook
 
-Lyria 4 evolves music generation into co-production. One bad bridge used to mean trashing a great chorus. But now you can now swap stems or genres, rewrite lyrics, translate vocals, or build around your own recordings without starting over. Try the full experience in @GoogleFlowMusic (https://t.co/GSccY9Gb8j) or the Gemini API.
+Our biggest upgrade yet to our original podcast format:
 
-What’s new:
-- conversational editing of stems, genres, lyrics
-- studio-grade 48kHz tracks up to 5 minutes
-- lyric translation in 28 languages
-- turn a hummed melody into an instrument
-- inpainting and extending
-- co-created with artists
+- add music and sound effects
+- add up to 10 hosts
+- define their roles (co-anchors, host+guest, etc)
+
+This is now available to Pro and Ultra users on mobile &amp; web and rolling out to Free users over the coming weeks. 
+
+Try it out and let us know what you think!
 
 Bio: VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio
-❤️ 928  🔁 85</description>
-      <pubDate>Tue, 15 Dec 2026 18:05:10 +0000</pubDate>
+❤️ 464  🔁 43</description>
+      <pubDate>Wed, 16 Dec 2026 18:08:16 +0000</pubDate>
     </item>
     <item>
-      <title>Thibault Sottiaux (@thsottiaux): Skydive + GPT-6.3 Astra in persistent mode</title>
-      <link>https://x.com/thsottiaux/status/2132943121143239029</link>
-      <guid isPermaLink="true">https://x.com/thsottiaux/status/2132943121143239029</guid>
-      <description>Skydive + GPT-6.3 Astra in persistent mode
+      <title>Boris Cherny (@bcherny): Another possible name for this: tech deflation</title>
+      <link>https://x.com/bcherny/status/2133392876956704898</link>
+      <guid isPermaLink="true">https://x.com/bcherny/status/2133392876956704898</guid>
+      <description>Another possible name for this: tech deflation
 
-Bio: Codex &amp; ChatGPT @OpenAI
-❤️ 8305  🔁 190</description>
-      <pubDate>Tue, 15 Dec 2026 20:57:22 +0000</pubDate>
+Bio: Claude @anthropicai
+❤️ 256  🔁 5</description>
+      <pubDate>Thu, 17 Dec 2026 02:44:33 +0000</pubDate>
     </item>
     <item>
-      <title>Peter Yang (@petergyang): Sus gmail sus https://t.co/UQfpl5xwPy</title>
-      <link>https://x.com/petergyang/status/2133052013672091845</link>
-      <guid isPermaLink="true">https://x.com/petergyang/status/2133052013672091845</guid>
-      <description>Sus gmail sus https://t.co/UQfpl5xwPy
+      <title>Boris Cherny (@bcherny): As models have gotten smarter, a new thing I have noticed is people on the team deferring work to th...</title>
+      <link>https://x.com/bcherny/status/2133385146942529738</link>
+      <guid isPermaLink="true">https://x.com/bcherny/status/2133385146942529738</guid>
+      <description>As models have gotten smarter, a new thing I have noticed is people on the team deferring work to the future, when newer models will be able to do the work more easily. Instead of building a feature today, they might punt it to a month or two from now when a more capable model will be able to build the feature better and faster.
+
+This is a side effect of accelerating progress, and of the growing opportunity cost of human time as our tools become more capable. Because product overhang is large, an hour of engineering time shipping something is often more valuable than an hour spent making slow progress on a problem that a future model will be able to make quick work of.
+
+A less generous interpretation is that we (engineers) are becoming lazier, expect models to do more, and are growing increasingly allergic to work that the model cannot do fairly autonomously.
+
+I’ve been calling this phenomenon Tech Credit, since it’s kind of the opposite of tech debt (doing work now and paying the cost later).
+
+Bio: Claude @anthropicai
+❤️ 5204  🔁 290</description>
+      <pubDate>Thu, 17 Dec 2026 02:13:50 +0000</pubDate>
+    </item>
+    <item>
+      <title>Peter Yang (@petergyang): Last year during holiday break we had a Claude Code moment where people realized how great it was an...</title>
+      <link>https://x.com/petergyang/status/2133382542690857284</link>
+      <guid isPermaLink="true">https://x.com/petergyang/status/2133382542690857284</guid>
+      <description>Last year during holiday break we had a Claude Code moment where people realized how great it was and adoption massively took off. 
+
+This year I think all the labs - OpenAI, Anthropic, Google, and maybe Meta? - are racing to have a similar moment.
+
+So I don't think the shipping is slowly down anytime soon.
 
 Bio: Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-❤️ 16  🔁 3</description>
-      <pubDate>Wed, 16 Dec 2026 04:10:04 +0000</pubDate>
+❤️ 75  🔁 2</description>
+      <pubDate>Thu, 17 Dec 2026 02:03:29 +0000</pubDate>
     </item>
     <item>
-      <title>Peter Yang (@petergyang): I hope this superhero era of movies can end and we can go back to making classics like Gladiator, La...</title>
-      <link>https://x.com/petergyang/status/2133026644139106697</link>
-      <guid isPermaLink="true">https://x.com/petergyang/status/2133026644139106697</guid>
-      <description>I hope this superhero era of movies can end and we can go back to making classics like Gladiator, Last Samurai, Tombstone and the like.
+      <title>Madhu Guru (@realmadhuguru): kabhi muse-y kabhi gham https://t.co/sKm6fX0Bes</title>
+      <link>https://x.com/realmadhuguru/status/2133238866358485022</link>
+      <guid isPermaLink="true">https://x.com/realmadhuguru/status/2133238866358485022</guid>
+      <description>kabhi muse-y kabhi gham https://t.co/sKm6fX0Bes
 
-Superhero AI CGI slop fest gets real old real fast - last good superhero movie I watched was Logan. https://t.co/0N9FmJK99L
-
-Bio: Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-❤️ 163  🔁 6</description>
-      <pubDate>Wed, 16 Dec 2026 02:29:16 +0000</pubDate>
+Bio: Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.
+❤️ 24  🔁 0</description>
+      <pubDate>Wed, 16 Dec 2026 16:32:34 +0000</pubDate>
     </item>
     <item>
-      <title>Peter Yang (@petergyang): I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe...</title>
-      <link>https://x.com/petergyang/status/2132996647269605812</link>
-      <guid isPermaLink="true">https://x.com/petergyang/status/2132996647269605812</guid>
-      <description>I spent 3 years working on analytics + tooling and looking at the best Roblox games, before you vibe code anything you need to think about:
+      <title>Thariq (@trq212): the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processe...</title>
+      <link>https://x.com/trq212/status/2133367730829152601</link>
+      <guid isPermaLink="true">https://x.com/trq212/status/2133367730829152601</guid>
+      <description>the goal of agents shouldn't be to automate creativity, but to enable entirely new creative processes
 
-1. Core loop: What is the central gameplay loop that makes the game fun? For example, in an RPG, it's explore -&gt; fight -&gt; upgrade. Without a fun core loop, you don't have a game.
+you can see this starting with the twitch streamers, but it's not just games. you can also make and edit music, 2d art, animation, videos, etc
 
-2. Progression: As players keep going through your core loop, how can they feel a sense of progression? In a RPG, that could be earning XP/coins, unlocking a skill tree, getting more levels, etc. Without progression, your game will be boring as hell no matter how good the graphics are.
+it doesn't have to be slop, bring your own sketches, mocap footage, psd files, video clips, beats, and build on them, you can use your own tools and the agents will work with them
 
-If you're vibe coding a game you shouldn't run some loop to make the graphics as good as they can be (while the game is as boring as it can be), you should focus on nailing the above with some prototype first and getting it into the hands of players for feedback.
-
-I haven't played either xQc or poteto's games but 99% of the AI game slop I see on here don't have either of the above and are just optimized for graphics and engagement on X.
-
-Bio: Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-❤️ 295  🔁 13</description>
-      <pubDate>Wed, 16 Dec 2026 00:30:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Thariq (@trq212): The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G</title>
-      <link>https://x.com/trq212/status/2133000468104413515</link>
-      <guid isPermaLink="true">https://x.com/trq212/status/2133000468104413515</guid>
-      <description>The top two steams on Twitch are vibe coding https://t.co/Cw12LC7P5G
+codex will enable people to make truly original art faster and better
 
 Bio: at your service @openai, formerly Claude Code @anthropicai
-❤️ 3756  🔁 114</description>
-      <pubDate>Wed, 16 Dec 2026 00:45:15 +0000</pubDate>
+❤️ 1683  🔁 80</description>
+      <pubDate>Thu, 17 Dec 2026 01:04:37 +0000</pubDate>
     </item>
     <item>
-      <title>Google Labs (@GoogleLabs): 🎶 Lyria 4 is available now in Google Flow Music 🎵
-
-🎙️ Try it todayyyyy
-
-(note: this post is designed...</title>
-      <link>https://x.com/GoogleLabs/status/2132900886397796709</link>
-      <guid isPermaLink="true">https://x.com/GoogleLabs/status/2132900886397796709</guid>
-      <description>🎶 Lyria 4 is available now in Google Flow Music 🎵
-
-🎙️ Try it todayyyyy
-
-(note: this post is designed to be sung out loud to all of your friends, family, coworkers, etc) https://t.co/eLbpWxTyAv
-
-Bio: Google’s home for our latest AI tools and experiments.
-❤️ 308  🔁 19</description>
-      <pubDate>Tue, 15 Dec 2026 18:09:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Amjad Masad (@amasad): The number one question I get since starting Replit:
-
-Is Replit built with Replit?
-
-It's even more r...</title>
-      <link>https://x.com/amasad/status/2132897122131612024</link>
-      <guid isPermaLink="true">https://x.com/amasad/status/2132897122131612024</guid>
-      <description>The number one question I get since starting Replit:
-
-Is Replit built with Replit?
-
-It's even more radical now: Nearly all work at Replit is done in Replit.
-
-Mega-bootstrapping. https://t.co/uvtJPgl7ct
+      <title>Amjad Masad (@amasad): Code Reviews! https://t.co/oThJthMLUB</title>
+      <link>https://x.com/amasad/status/2133349175890940399</link>
+      <guid isPermaLink="true">https://x.com/amasad/status/2133349175890940399</guid>
+      <description>Code Reviews! https://t.co/oThJthMLUB
 
 Bio: ceo @replit. civilizationist
-❤️ 314  🔁 23</description>
-      <pubDate>Tue, 15 Dec 2026 17:54:35 +0000</pubDate>
+❤️ 70  🔁 4</description>
+      <pubDate>Wed, 16 Dec 2026 23:50:53 +0000</pubDate>
     </item>
     <item>
-      <title>Amjad Masad (@amasad): We asked Replit Missions to optimize our own billing infrastructure.
+      <title>Amjad Masad (@amasad): I always admired what @sdrzn and team built at Cline. They were one of the first to show the world w...</title>
+      <link>https://x.com/amasad/status/2133238550019653859</link>
+      <guid isPermaLink="true">https://x.com/amasad/status/2133238550019653859</guid>
+      <description>I always admired what @sdrzn and team built at Cline. They were one of the first to show the world what coding agents could do, and did it all in the open.
 
-It made billing 9x faster for ...</title>
-      <link>https://x.com/amasad/status/2132894608556486732</link>
-      <guid isPermaLink="true">https://x.com/amasad/status/2132894608556486732</guid>
-      <description>We asked Replit Missions to optimize our own billing infrastructure.
+We’ve been focused on bringing software dev to everyone in the enterprise. With Cline, we bring professional developers into the same workspace.
 
-It made billing 9x faster for our biggest customers, reduced database writes by 77%, and formally proved the billing math correct in Lean. https://t.co/DUck0rwqEA
+Welcome to Replit!
 
 Bio: ceo @replit. civilizationist
-❤️ 140  🔁 8</description>
-      <pubDate>Tue, 15 Dec 2026 17:44:36 +0000</pubDate>
+❤️ 178  🔁 16</description>
+      <pubDate>Wed, 16 Dec 2026 16:31:18 +0000</pubDate>
     </item>
     <item>
-      <title>Amjad Masad (@amasad): If the universe will eventually be teeming with an astronomical number of digital minds, why do we f...</title>
-      <link>https://x.com/amasad/status/2132865247400616144</link>
-      <guid isPermaLink="true">https://x.com/amasad/status/2132865247400616144</guid>
-      <description>If the universe will eventually be teeming with an astronomical number of digital minds, why do we find ourselves alive at the precise moment we’re about to create the first one?
+      <title>Guillermo Rauch (@rauchg): I feel privileged to announce that Mark Mildenberger is joining Vercel as Chief Legal Officer.
 
-Bio: ceo @replit. civilizationist
-❤️ 3041  🔁 128</description>
-      <pubDate>Tue, 15 Dec 2026 15:47:56 +0000</pubDate>
+As f...</title>
+      <link>https://x.com/rauchg/status/2133355992280887723</link>
+      <guid isPermaLink="true">https://x.com/rauchg/status/2133355992280887723</guid>
+      <description>I feel privileged to announce that Mark Mildenberger is joining Vercel as Chief Legal Officer.
+
+As former Chief Counsel at AWS, he saw quarterly revenue grow from under $1B to $46B over 14 years.
+
+Excited to build the next chapter of Vercel together
+https://t.co/Ls52XWNwcL
+
+Bio: @vercel CEO
+❤️ 274  🔁 8</description>
+      <pubDate>Thu, 17 Dec 2026 00:17:59 +0000</pubDate>
     </item>
     <item>
-      <title>Aaron Levie (@levie): Key point here. Literally almost everything we’re seeing with AI right now is still about agents lev...</title>
-      <link>https://x.com/levie/status/2133084083085312409</link>
-      <guid isPermaLink="true">https://x.com/levie/status/2133084083085312409</guid>
-      <description>Key point here. Literally almost everything we’re seeing with AI right now is still about agents leveraging the tools we already use. And they’re still insanely productive. But the speed bumps, inefficiencies, slowdowns are there because people can only do things serially, and agents have largely had to carry over these deficiencies.
+      <title>Guillermo Rauch (@rauchg): We're expanding our collaboration with the leading SI companies on the open standard for agent exten...</title>
+      <link>https://x.com/rauchg/status/2133315860152631532</link>
+      <guid isPermaLink="true">https://x.com/rauchg/status/2133315860152631532</guid>
+      <description>We're expanding our collaboration with the leading SI companies on the open standard for agent extensibility https://t.co/evoFtsmxjX
 
-Things will actually start to get wild as a new crop of tools are built for a world where an agent is the main or *only* user of the service. When you have swarms of agents that use tools 100X faster (or in parallel) compared to people, everything will need to change.
-
-We’re seeing signs of this in search, finance, infra, coding, 3D modeling, and other categories but the list will eventually be far longer. Cyber, manufacturing, life sciences, commerce, knowledge worker tools, and on and on. 
-
-Essentially any area where agents can usefully parallelize work, and where that parallelization throughput is slowed down due to friction in tools that humans needed, will be rebuilt for agents. It may happen slowly and subtly, but agents will eventually prefer the tools built for them, and those will become better and better until they topple the historical ones.
-
-The internet and software will largely be built primarily for agents to be productive over time.
-
-Bio: ceo @box - your business lives in content. unleash it with AI
-❤️ 11  🔁 0</description>
-      <pubDate>Wed, 16 Dec 2026 06:17:30 +0000</pubDate>
+Bio: @vercel CEO
+❤️ 174  🔁 4</description>
+      <pubDate>Wed, 16 Dec 2026 21:38:30 +0000</pubDate>
     </item>
     <item>
-      <title>Ryo Lu (@ryolu_): added ferries, towns, better lighting
-also as a mac screensaver
+      <title>Guillermo Rauch (@rauchg): Making the fastest deployment infrastructure in the world pushes us to improve the entire stack. Her...</title>
+      <link>https://x.com/rauchg/status/2133314906212745528</link>
+      <guid isPermaLink="true">https://x.com/rauchg/status/2133314906212745528</guid>
+      <description>Making the fastest deployment infrastructure in the world pushes us to improve the entire stack. Here's our writeup on diagnosing, patching and contributing a fix to the Linux kernel https://t.co/QczapET6jV
 
-download here: https://t.co/8utjl19...</title>
-      <link>https://x.com/ryolu_/status/2133033327535984686</link>
-      <guid isPermaLink="true">https://x.com/ryolu_/status/2133033327535984686</guid>
-      <description>added ferries, towns, better lighting
-also as a mac screensaver
-
-download here: https://t.co/8utjl19Zi0 https://t.co/bMoyvVCtJK https://t.co/gF8nbuUwTI
-
-Bio: Designed Cursor @build, @NotionHQ, @Stripe, built startups. I make a world where anyone can make software. Aspiring k-pop idol.
-❤️ 161  🔁 2</description>
-      <pubDate>Wed, 16 Dec 2026 02:55:49 +0000</pubDate>
+Bio: @vercel CEO
+❤️ 178  🔁 5</description>
+      <pubDate>Wed, 16 Dec 2026 21:34:43 +0000</pubDate>
     </item>
     <item>
-      <title>Garry Tan (@garrytan): This has been pretty amazing for analyzing video https://t.co/z0aLZrEGZj</title>
-      <link>https://x.com/garrytan/status/2133080111771713882</link>
-      <guid isPermaLink="true">https://x.com/garrytan/status/2133080111771713882</guid>
-      <description>This has been pretty amazing for analyzing video https://t.co/z0aLZrEGZj
+      <title>Garry Tan (@garrytan): Current model meta IMO
+
+Astra 6.3 CEO and science researcher 
+Gemini Neon software engineer
+Opus 5.5...</title>
+      <link>https://x.com/garrytan/status/2133403410716312054</link>
+      <guid isPermaLink="true">https://x.com/garrytan/status/2133403410716312054</guid>
+      <description>Current model meta IMO
+
+Astra 6.3 CEO and science researcher 
+Gemini Neon software engineer
+Opus 5.5 curdmudgeon engineering manager and adversarial neckbeard
 
 Bio: President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
-❤️ 52  🔁 2</description>
-      <pubDate>Wed, 16 Dec 2026 06:01:44 +0000</pubDate>
+❤️ 868  🔁 27</description>
+      <pubDate>Thu, 17 Dec 2026 03:26:24 +0000</pubDate>
     </item>
     <item>
-      <title>Garry Tan (@garrytan): It’s a pattern 😞 https://t.co/iuTmSIpIOs</title>
-      <link>https://x.com/garrytan/status/2133040192802226534</link>
-      <guid isPermaLink="true">https://x.com/garrytan/status/2133040192802226534</guid>
-      <description>It’s a pattern 😞 https://t.co/iuTmSIpIOs
+      <title>Garry Tan (@garrytan): Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and intere...</title>
+      <link>https://x.com/garrytan/status/2133334907284070621</link>
+      <guid isPermaLink="true">https://x.com/garrytan/status/2133334907284070621</guid>
+      <description>Adding Gemini Decisions 2 API to your AI agent to process your voice messages is very fun and interesting. 
+
+Some days I literally feel like I'm building the computer in Her. This is one of those days. https://t.co/PvZH3KBAPd
 
 Bio: President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
-❤️ 101  🔁 3</description>
-      <pubDate>Wed, 16 Dec 2026 03:23:06 +0000</pubDate>
+❤️ 298  🔁 8</description>
+      <pubDate>Wed, 16 Dec 2026 22:54:11 +0000</pubDate>
     </item>
     <item>
-      <title>Garry Tan (@garrytan): We need to fund recovery and treatment instead of more funding towards Jackie Fielder’s nonprofit cr...</title>
-      <link>https://x.com/garrytan/status/2133009425653010533</link>
-      <guid isPermaLink="true">https://x.com/garrytan/status/2133009425653010533</guid>
-      <description>We need to fund recovery and treatment instead of more funding towards Jackie Fielder’s nonprofit cronies who increase the cycle of doing drugs until you die on the streets https://t.co/TLswlW8khf
+      <title>Garry Tan (@garrytan): AGI is already having an incredible impact on all fields not just software. 
+
+Look at the strides in...</title>
+      <link>https://x.com/garrytan/status/2133234439698416061</link>
+      <guid isPermaLink="true">https://x.com/garrytan/status/2133234439698416061</guid>
+      <description>AGI is already having an incredible impact on all fields not just software. 
+
+Look at the strides in history by @ResObscura https://t.co/gLSyYolzWu
 
 Bio: President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
-❤️ 47  🔁 2</description>
-      <pubDate>Wed, 16 Dec 2026 01:20:51 +0000</pubDate>
+❤️ 95  🔁 6</description>
+      <pubDate>Wed, 16 Dec 2026 16:14:58 +0000</pubDate>
     </item>
     <item>
-      <title>Matt Turck (@mattturck): 𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that ...</title>
-      <link>https://x.com/mattturck/status/2132889776088817790</link>
-      <guid isPermaLink="true">https://x.com/mattturck/status/2132889776088817790</guid>
-      <description>𝘌𝘯𝘵𝘦𝘳𝘱𝘳𝘪𝘴𝘦 𝘴𝘢𝘭𝘦𝘴 (𝘯.): a noun phrase referring to the process of convincing large corporations that Anthropic cannot do the thing you're selling out of the box.
+      <title>Zara Zhang (@zarazhangrui): Watch on YouTube: https://t.co/Tzc6TiPE6S</title>
+      <link>https://x.com/zarazhangrui/status/2133355262811771375</link>
+      <guid isPermaLink="true">https://x.com/zarazhangrui/status/2133355262811771375</guid>
+      <description>Watch on YouTube: https://t.co/Tzc6TiPE6S
 
-Bio: VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.
-❤️ 536  🔁 31</description>
-      <pubDate>Tue, 15 Dec 2026 17:25:24 +0000</pubDate>
+Bio: Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
+❤️ 6  🔁 0</description>
+      <pubDate>Thu, 17 Dec 2026 00:15:05 +0000</pubDate>
     </item>
     <item>
-      <title>Zara Zhang (@zarazhangrui): Aaand: https://t.co/8UwBYBxLHn</title>
-      <link>https://x.com/zarazhangrui/status/2132875238157541643</link>
-      <guid isPermaLink="true">https://x.com/zarazhangrui/status/2132875238157541643</guid>
-      <description>Aaand: https://t.co/8UwBYBxLHn
+      <title>Zara Zhang (@zarazhangrui): Made a 8-min step-by-step tutorial on how I made this 
 
-Bio: Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd</description>
-      <pubDate>Tue, 15 Dec 2026 16:27:38 +0000</pubDate>
+(YouTube link below) https://t.co/lKm9W41AYu...</title>
+      <link>https://x.com/zarazhangrui/status/2133355046574461414</link>
+      <guid isPermaLink="true">https://x.com/zarazhangrui/status/2133355046574461414</guid>
+      <description>Made a 8-min step-by-step tutorial on how I made this 
+
+(YouTube link below) https://t.co/lKm9W41AYu https://t.co/OAvkfP73TP
+
+Bio: Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
+❤️ 110  🔁 4</description>
+      <pubDate>Thu, 17 Dec 2026 00:14:13 +0000</pubDate>
     </item>
     <item>
-      <title>Nikunj Kothari (@nikunj): I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox fo...</title>
-      <link>https://x.com/nikunj/status/2133047400021565891</link>
-      <guid isPermaLink="true">https://x.com/nikunj/status/2133047400021565891</guid>
-      <description>I honestly could exceed my yearly income if I simply accepted every inbound that came in my inbox for quote tweets.. 
+      <title>Zara Zhang (@zarazhangrui): so cool! https://t.co/gLPweNwVTq</title>
+      <link>https://x.com/zarazhangrui/status/2133354502103482399</link>
+      <guid isPermaLink="true">https://x.com/zarazhangrui/status/2133354502103482399</guid>
+      <description>so cool! https://t.co/gLPweNwVTq
 
-But what’s the joy of simply being a hit job for a megaphone?
+Bio: Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
+❤️ 7  🔁 3</description>
+      <pubDate>Thu, 17 Dec 2026 00:12:03 +0000</pubDate>
+    </item>
+    <item>
+      <title>Nikunj Kothari (@nikunj): Wire sent, Series A closed, thrilled to back some exceptional humans - perfect end to this year. 
 
-Too many playing short term games especially on this platform. Your reputation is all you’ll have. Play infinite games!
+E...</title>
+      <link>https://x.com/nikunj/status/2133348631482859976</link>
+      <guid isPermaLink="true">https://x.com/nikunj/status/2133348631482859976</guid>
+      <description>Wire sent, Series A closed, thrilled to back some exceptional humans - perfect end to this year. 
+
+Expect to hear about their work in the upcoming year.. or maybe not since they largely crush in silence 🫡 https://t.co/aQX0MLxNIi
 
 Bio: partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
-❤️ 38  🔁 0</description>
-      <pubDate>Wed, 16 Dec 2026 03:51:44 +0000</pubDate>
+❤️ 75  🔁 0</description>
+      <pubDate>Wed, 16 Dec 2026 23:48:44 +0000</pubDate>
     </item>
     <item>
-      <title>Nikunj Kothari (@nikunj): Textile shopping is so much fun
-
-📍old city, ahmedabad https://t.co/3mZpyXFHfI</title>
-      <link>https://x.com/nikunj/status/2132790095212327181</link>
-      <guid isPermaLink="true">https://x.com/nikunj/status/2132790095212327181</guid>
-      <description>Textile shopping is so much fun
-
-📍old city, ahmedabad https://t.co/3mZpyXFHfI
-
-Bio: partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
-❤️ 215  🔁 4</description>
-      <pubDate>Tue, 15 Dec 2026 10:49:18 +0000</pubDate>
-    </item>
-    <item>
-      <title>Peter Steinberger (@steipete): slick. https://t.co/QPFxEKaaGJ</title>
-      <link>https://x.com/steipete/status/2132972106111762749</link>
-      <guid isPermaLink="true">https://x.com/steipete/status/2132972106111762749</guid>
-      <description>slick. https://t.co/QPFxEKaaGJ
-
-Bio: Polyagentmorous ClawFather. Came back from retirement to mess with AI and help a lobster take over the world.
-@OpenClaw🦞 + @OpenAI
-❤️ 489  🔁 19</description>
-      <pubDate>Tue, 15 Dec 2026 22:52:33 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dan Shipper (@danshipper): awesome conversation!! https://t.co/vGsS7OU744</title>
-      <link>https://x.com/danshipper/status/2133013637082304718</link>
-      <guid isPermaLink="true">https://x.com/danshipper/status/2133013637082304718</guid>
-      <description>awesome conversation!! https://t.co/vGsS7OU744
+      <title>Dan Shipper (@danshipper): all this and much more in today's @every: https://t.co/kxIiiE3rDj</title>
+      <link>https://x.com/danshipper/status/2133336731294253358</link>
+      <guid isPermaLink="true">https://x.com/danshipper/status/2133336731294253358</guid>
+      <description>all this and much more in today's @every: https://t.co/kxIiiE3rDj
 
 Bio: ceo @every | the only subscription you need to stay at the edge of AI
-❤️ 6  🔁 1</description>
-      <pubDate>Wed, 16 Dec 2026 01:37:35 +0000</pubDate>
+❤️ 2  🔁 0</description>
+      <pubDate>Wed, 16 Dec 2026 23:01:26 +0000</pubDate>
     </item>
     <item>
-      <title>Dan Shipper (@danshipper): went on @gregisenberg's pod to talk about Skydive https://t.co/vypfom2D9y</title>
-      <link>https://x.com/danshipper/status/2133008825062162606</link>
-      <guid isPermaLink="true">https://x.com/danshipper/status/2133008825062162606</guid>
-      <description>went on @gregisenberg's pod to talk about Skydive https://t.co/vypfom2D9y
+      <title>Dan Shipper (@danshipper): VIBE SHIFT:
+
+When Astra 6.3 came out we said it was a good model, but no one on our team @every had ...</title>
+      <link>https://x.com/danshipper/status/2133336668480421945</link>
+      <guid isPermaLink="true">https://x.com/danshipper/status/2133336668480421945</guid>
+      <description>VIBE SHIFT:
+
+When Astra 6.3 came out we said it was a good model, but no one on our team @every had switched to it. 
+
+but Astra 6.3 in Persistent mode is starting to melt our cold hearts. you can do genuinely new things with it, and it's starting to feel weird not  being able to say "go work on this for 6 hours"
 
 Bio: ceo @every | the only subscription you need to stay at the edge of AI
-❤️ 35  🔁 3</description>
-      <pubDate>Wed, 16 Dec 2026 01:18:27 +0000</pubDate>
+❤️ 348  🔁 13</description>
+      <pubDate>Wed, 16 Dec 2026 23:01:11 +0000</pubDate>
     </item>
     <item>
-      <title>Dan Shipper (@danshipper): @Atlassian @joshm @hursh @lauraentis @every also this is one of the most beautiful article experienc...</title>
-      <link>https://x.com/danshipper/status/2132911189285843200</link>
-      <guid isPermaLink="true">https://x.com/danshipper/status/2132911189285843200</guid>
-      <description>@Atlassian @joshm @hursh @lauraentis @every also this is one of the most beautiful article experiences we've ever published 
-
-extremely proud of this team!! @lauraentis @dealville and many more
+      <title>Dan Shipper (@danshipper): lfg https://t.co/DZGm4r8OIb</title>
+      <link>https://x.com/danshipper/status/2133331879571210580</link>
+      <guid isPermaLink="true">https://x.com/danshipper/status/2133331879571210580</guid>
+      <description>lfg https://t.co/DZGm4r8OIb
 
 Bio: ceo @every | the only subscription you need to stay at the edge of AI
-❤️ 15  🔁 1</description>
-      <pubDate>Tue, 15 Dec 2026 18:50:29 +0000</pubDate>
+❤️ 7  🔁 0</description>
+      <pubDate>Wed, 16 Dec 2026 22:42:10 +0000</pubDate>
     </item>
     <item>
-      <title>Sam Altman (@sama): Come for the math updates, stay for Dan's adjective choices https://t.co/5zmYVej5zW</title>
-      <link>https://x.com/sama/status/2132863679729144211</link>
-      <guid isPermaLink="true">https://x.com/sama/status/2132863679729144211</guid>
-      <description>Come for the math updates, stay for Dan's adjective choices https://t.co/5zmYVej5zW
+      <title>Aditya Agarwal (@adityaag): If you’re working on something most of your friends think is impossible, come find your people at @s...</title>
+      <link>https://x.com/adityaag/status/2133263629969715230</link>
+      <guid isPermaLink="true">https://x.com/adityaag/status/2133263629969715230</guid>
+      <description>If you’re working on something most of your friends think is impossible, come find your people at @spc.
+
+We want to fund your exploration.
+
+Get in touch by January 10th to join us early in the new year.
+
+https://t.co/xWaXyqCFGR
+
+Bio: General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad
+❤️ 28  🔁 4</description>
+      <pubDate>Wed, 16 Dec 2026 18:10:58 +0000</pubDate>
+    </item>
+    <item>
+      <title>Aditya Agarwal (@adityaag): I keep hearing about teams building 10x faster with AI.
+
+Yet so many of the smartest people I meet a...</title>
+      <link>https://x.com/adityaag/status/2133263628061049275</link>
+      <guid isPermaLink="true">https://x.com/adityaag/status/2133263628061049275</guid>
+      <description>I keep hearing about teams building 10x faster with AI.
+
+Yet so many of the smartest people I meet are building versions of the same idea.
+
+I’m much more interested in what you’re willing to attempt today that you wouldn’t have touched two years ago.
+
+This is a big part of why we've refocused @spc exclusively on people working on frontier technologies and markets.
+
+We’ll miss some extraordinary businesses built in the coming wave of AI adoption. I’m comfortable with that. I think this is a unique moment in technology and we want to commit our time and resources to the people who will fundamentally change what’s possible over the next decade.
+
+This sort of frontier work often looks a little weird (or risky) at first.
+
+One of @banburismus_ early demos at @GoodfireAI involved turning up a feature inside Llama 3.3 to make it talk like a pirate.
+
+Beneath that seemingly silly experiment was a profound insight. We could understand and directly manipulate the internal workings of AI models. This week, Goodfire announced a $200M raise to pursue that vision.
+
+It’s easy to recognize ambition in hindsight. It’s much harder to believe it when all you’ve seen is a model talking like a pirate.
+
+But if we believe this is a moment for founders to take big risks, we should be willing to take them too.
+
+This is why we’re rethinking two things about what it takes to pursue frontier work:
+
+1/ The environment.
+
+We’ve deliberately brought more researchers, scientists, roboticists, and open-source contributors into SPC. Many don’t think of themselves as founders. Some of the most interesting companies we’ve backed started precisely this way.
+
+There’s something incredibly powerful about spending your days surrounded by people whose ambitions force you to reconsider your own.
+
+Ambition is infectious.
+
+2/ The resources.
+
+We raised $575M to back people from their first experiment through scale. We’re developing more flexible ways to fund exploration and share technical risk with founders.
+
+We’re also bringing compute online, starting with $500K in credits and expanding to dedicated clusters for our companies in 2027.
+
+We'll have more to announce soon on both the environment and resources at SPC.
+
+Bio: General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad
+❤️ 162  🔁 17</description>
+      <pubDate>Wed, 16 Dec 2026 18:10:57 +0000</pubDate>
+    </item>
+    <item>
+      <title>Sam Altman (@sama): (And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)</title>
+      <link>https://x.com/sama/status/2133338224638742597</link>
+      <guid isPermaLink="true">https://x.com/sama/status/2133338224638742597</guid>
+      <description>(And several hundred dollars of spend authorization on your credit card for parts, motors, etc.)
 
 Bio: The mission of OpenAI is to ensure that AGI benefits all of humanity
-❤️ 5483  🔁 164</description>
-      <pubDate>Tue, 15 Dec 2026 15:41:42 +0000</pubDate>
+❤️ 1318  🔁 34</description>
+      <pubDate>Wed, 16 Dec 2026 23:07:22 +0000</pubDate>
     </item>
     <item>
-      <title>Claude (@claudeai): Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B...</title>
-      <link>https://x.com/claudeai/status/2132962348159676551</link>
-      <guid isPermaLink="true">https://x.com/claudeai/status/2132962348159676551</guid>
-      <description>Salesforce in Claude is now generally available, with new skills for Marketing, Revenue Cloud, and B2B Commerce alongside Sales.
+      <title>Sam Altman (@sama): We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 c...</title>
+      <link>https://x.com/sama/status/2133338112294302061</link>
+      <guid isPermaLink="true">https://x.com/sama/status/2133338112294302061</guid>
+      <description>We were promised flying cars, so we made 6.3 astra which can make you a mini flying car from a 140 character prompt.
 
-Available on Team and Enterprise plans.  https://t.co/LEt0hkp1kU https://t.co/pqYAq9IwAi
-
-Bio: Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.
-❤️ 2232  🔁 147</description>
-      <pubDate>Tue, 15 Dec 2026 22:13:46 +0000</pubDate>
+Bio: The mission of OpenAI is to ensure that AGI benefits all of humanity
+❤️ 13592  🔁 479</description>
+      <pubDate>Wed, 16 Dec 2026 23:06:56 +0000</pubDate>
     </item>
     <item>
-      <title>Claude (@claudeai): Max users can now claim a Claude username and profile in supported regions. Share the artifacts you ...</title>
-      <link>https://x.com/claudeai/status/2132933995763511721</link>
-      <guid isPermaLink="true">https://x.com/claudeai/status/2132933995763511721</guid>
-      <description>Max users can now claim a Claude username and profile in supported regions. Share the artifacts you make and see what others are building. https://t.co/nDcNC3aH1Q
+      <title>Sam Altman (@sama): https://t.co/TS2shBlIne https://t.co/3OnD1EVRQe</title>
+      <link>https://x.com/sama/status/2133329653511401622</link>
+      <guid isPermaLink="true">https://x.com/sama/status/2133329653511401622</guid>
+      <description>https://t.co/TS2shBlIne https://t.co/3OnD1EVRQe
 
-Bio: Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.
-❤️ 4946  🔁 189</description>
-      <pubDate>Tue, 15 Dec 2026 20:21:07 +0000</pubDate>
+Bio: The mission of OpenAI is to ensure that AGI benefits all of humanity
+❤️ 15141  🔁 524</description>
+      <pubDate>Wed, 16 Dec 2026 22:33:19 +0000</pubDate>
     </item>
     <item>
-      <title>Claude (@claudeai): Access to Claude Science is moving into Claude, so researchers can do their scientific work alongsid...</title>
-      <link>https://x.com/claudeai/status/2132915468659052919</link>
-      <guid isPermaLink="true">https://x.com/claudeai/status/2132915468659052919</guid>
-      <description>Access to Claude Science is moving into Claude, so researchers can do their scientific work alongside their other projects and tools. The core features are staying the same, including running jobs on your own clusters, iterative analysis, and reproducible results.
+      <title>Claude (@claudeai): Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment wo...</title>
+      <link>https://x.com/claudeai/status/2133299265791316265</link>
+      <guid isPermaLink="true">https://x.com/claudeai/status/2133299265791316265</guid>
+      <description>Radical Health gives cancer patients anywhere in the US an expert opinion on what their treatment would look like with the world’s top oncologists, plus 24/7 nursing support.
 
-Access to the standalone app ends tomorrow for Pro, Max, Ultra, and Team plans (January 8 for Enterprise). You can bring your projects, chats, files, and project memory into Claude at any time, even after that.
-
-Learn more: https://t.co/fMjcCZwzQE
+Founder and CEO Simone Korsgaard Jensen on building it with Claude. https://t.co/Lz9dQJYUGR
 
 Bio: Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.
-❤️ 4247  🔁 242</description>
-      <pubDate>Tue, 15 Dec 2026 19:07:30 +0000</pubDate>
+❤️ 3419  🔁 262</description>
+      <pubDate>Wed, 16 Dec 2026 20:32:34 +0000</pubDate>
+    </item>
+    <item>
+      <title>Claude (@claudeai): Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all...</title>
+      <link>https://x.com/claudeai/status/2133249367868092649</link>
+      <guid isPermaLink="true">https://x.com/claudeai/status/2133249367868092649</guid>
+      <description>Claude for Outlook is now generally available, joining Claude for Excel, PowerPoint, and Word on all paid plans.
+
+We've also added new redlining capabilities in Word, and faster deck building in PowerPoint.
+
+Read more: https://t.co/999PMASk8V https://t.co/ImLAd00tmA
+
+Bio: Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.
+❤️ 8409  🔁 474</description>
+      <pubDate>Wed, 16 Dec 2026 17:14:17 +0000</pubDate>
     </item>
   </channel>
 </rss>
