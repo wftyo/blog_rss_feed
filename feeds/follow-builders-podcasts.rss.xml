@@ -4,19 +4,14 @@
     <title>Follow Builders — Podcasts</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI podcasts tracked by follow-builders</description>
-    <lastBuildDate>Sat, 19 Dec 2026 06:25:05 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 06:26:25 +0000</lastBuildDate>
     <item>
-      <title>[Latent Space] Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes</title>
-      <link>https://www.youtube.com/@LatentSpacePod</link>
-      <guid isPermaLink="true">https://www.youtube.com/@LatentSpacePod</guid>
-      <description>Our line is that individuals have never achieved anything, teams achieved everything.
-
-We showed the early Macintosh, uh, pictures of Steve Jobs, you know, but we blacked out Steve Jobs, and you saw all the other people behind him that made the Macintosh. We have a massive graph.
-
-We're now north of two hundred and fifty billion objects and connections. You know, I spoke to a customer early this morning. They were just past a hundred million objects and connections in their Teamwork graph.
-
-We h...</description>
-      <pubDate>Fri, 18 Dec 2026 15:00:00 +0000</pubDate>
+      <title>[Unsupervised Learning] Ep 100: The State of Compute With Sail CEO Neil Movva</title>
+      <link>https://www.youtube.com/@RedpointAI</link>
+      <guid isPermaLink="true">https://www.youtube.com/@RedpointAI</guid>
+      <description>Speaker 1 | 00:00 - 00:25
+This is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that economies of scale that go to cloud compute would generally favor the hyperscalers and their associates as an anthropic of an AI, just sucking up all the supply in the world. They would, given the chance. NVIDIA wants a healthy, diverse ecosystem of people who can buy their chips. Because they play the five or ten year game as opposed to the one year game, they have explicitly allocated mo...</description>
+      <pubDate>Thu, 17 Dec 2026 13:55:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
