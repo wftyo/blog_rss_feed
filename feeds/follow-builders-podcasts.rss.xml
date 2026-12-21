@@ -4,14 +4,17 @@
     <title>Follow Builders — Podcasts</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI podcasts tracked by follow-builders</description>
-    <lastBuildDate>Sun, 20 Dec 2026 06:26:25 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 06:36:06 +0000</lastBuildDate>
     <item>
-      <title>[Unsupervised Learning] Ep 100: The State of Compute With Sail CEO Neil Movva</title>
-      <link>https://www.youtube.com/@RedpointAI</link>
-      <guid isPermaLink="true">https://www.youtube.com/@RedpointAI</guid>
-      <description>Speaker 1 | 00:00 - 00:25
-This is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that economies of scale that go to cloud compute would generally favor the hyperscalers and their associates as an anthropic of an AI, just sucking up all the supply in the world. They would, given the chance. NVIDIA wants a healthy, diverse ecosystem of people who can buy their chips. Because they play the five or ten year game as opposed to the one year game, they have explicitly allocated mo...</description>
-      <pubDate>Thu, 17 Dec 2026 13:55:47 +0000</pubDate>
+      <title>[The MAD Podcast with Matt Turck] AI Cracked Riemann. But Can It Really Invent? | Kenneth Stanley (ex-OpenAI)</title>
+      <link>https://www.youtube.com/@DataDrivenNYC/videos</link>
+      <guid isPermaLink="true">https://www.youtube.com/@DataDrivenNYC/videos</guid>
+      <description>Speaker 1 | 00:00 - 00:22
+Think about what an LLM is today, it's a model of a very old and very experienced person. I mean, who's been exposed to everything. Like, no one has that level of experience. It's absolutely drowning in dogma. The more that I feed you great creative output, even your own great creative output, the more that you're reinforcing, mimicking past creative acts.
+
+Speaker 1 | 00:22 - 00:38
+But that's the wrong lesson when it comes to creativity. Creativity is all about divergi...</description>
+      <pubDate>Thu, 17 Dec 2026 12:30:01 +0000</pubDate>
     </item>
   </channel>
 </rss>
