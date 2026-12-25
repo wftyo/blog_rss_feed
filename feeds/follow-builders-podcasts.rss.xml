@@ -4,35 +4,19 @@
     <title>Follow Builders — Podcasts</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI podcasts tracked by follow-builders</description>
-    <lastBuildDate>Thu, 24 Dec 2026 06:28:07 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:28:21 +0000</lastBuildDate>
     <item>
-      <title>[AI &amp; I by Every] How Sahil Lavingia Built an IRS App With Claude</title>
-      <link>https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL</link>
-      <guid isPermaLink="true">https://www.youtube.com/playlist?list=PLuMcoKK9mKgHtW_o9h5sGO2vXrffKHwJL</guid>
-      <description>Yeah, there's a lot of jokes about timeframes, you know, at the IRS.
+      <title>[Latent Space] The Death of Human Code Review? — Greptile CEO Daksh Gupta</title>
+      <link>https://www.youtube.com/@LatentSpacePod</link>
+      <guid isPermaLink="true">https://www.youtube.com/@LatentSpacePod</guid>
+      <description>PMF is absolutely, like, ephemeral and rented, and it's not, it's not an owned thing. Like, you can lose it at any point.
 
-Right.
+We do about 2% of all pull requests on GitHub every day today and, uh, serve 10,000 companies: Nvidia, Coinbase, Scale. I think something like 10% of GDP growth last year was inference.
 
-Saho's telling me that every time he tells them his team, it's done, they're like, what do you mean it's done?
+Like, single-digit percentage of GDP growth last year was file read-to-cache write [laughs]. You have to delete the product constantly. Every insight is a depreciating asset.
 
-We talked about this yesterday.
-
-We're currently talking about this.
-
-Don't finish the sentence.
-
-I've already implemented your feedback.
-
-I know what you're going to say.
-
-It's implemented.
-
-It is already done.
-
-Why would the tech darling CEO of Gumroad leave Silicon Valley to join the IRS?
-
-Sahil Lavinia jo...</description>
-      <pubDate>Wed, 23 Dec 2026 14:00:00 +0000</pubDate>
+Every time you...</description>
+      <pubDate>Thu, 24 Dec 2026 19:22:22 +0000</pubDate>
     </item>
   </channel>
 </rss>

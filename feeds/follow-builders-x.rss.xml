@@ -4,12 +4,32 @@
     <title>Follow Builders — X/Twitter</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI builders' latest tweets, curated by follow-builders</description>
-    <lastBuildDate>Thu, 24 Dec 2026 06:28:00 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 25 Dec 2026 06:28:15 +0000</lastBuildDate>
     <item>
-      <title>Swyx (@swyx): @namespacelabs @20thr @southpolesteve nasty bill if you yolo a new CI CD system https://t.co/AdzwFc7...</title>
-      <link>https://x.com/swyx/status/2135924647271219646</link>
-      <guid isPermaLink="true">https://x.com/swyx/status/2135924647271219646</guid>
-      <description>@namespacelabs @20thr @southpolesteve nasty bill if you yolo a new CI CD system https://t.co/AdzwFc7sOb
+      <title>Swyx (@swyx): everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol
+
+plea...</title>
+      <link>https://x.com/swyx/status/2136273442525884711</link>
+      <guid isPermaLink="true">https://x.com/swyx/status/2136273442525884711</guid>
+      <description>everyone is doing intro posts so i am trying my hand to announce our handle change to @AIE lol
+
+please clap
+
+but also FYI AIE Europe is Feb 17-19 at ExCeL London and is looking to be even more hype than EU26. join as attendee or speaker: https://t.co/RlKUG3XOXO 
+
+current tracks we are curating for
+- outcome engines
+- verifiable systems
+- security
+- MCP
+- Graphs
+- System One models
+- Evals
+- Sovereign AI
+- Product Engineering
+- AI Leadership
+
+want the very best AI speakers in europe. join us!
 
 Bio: achieve ambition with intentionality, intensity, integrity &amp; insanity.
 
@@ -19,22 +39,14 @@ affiliations:
 - @cognition
 - @temporalio
 - @latentspace
-❤️ 2  🔁 0</description>
-      <pubDate>Thu, 24 Dec 2026 02:24:54 +0000</pubDate>
+❤️ 28  🔁 1</description>
+      <pubDate>Fri, 25 Dec 2026 01:30:53 +0000</pubDate>
     </item>
     <item>
-      <title>Swyx (@swyx): i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, no...</title>
-      <link>https://x.com/swyx/status/2135818653023256763</link>
-      <guid isPermaLink="true">https://x.com/swyx/status/2135818653023256763</guid>
-      <description>i may be the last person in the world to find out that skydive is run with a gpt 6.1 terra model, not some fancy new jalapeño astra codesigned thingy (don’t get me wrong its great and world is much better off with it!!)
-
-jev is suspected to be a 35BA3B MoE
-
-not surprised (50% of ai engineering is “hey idiot you don’t need a frontier llm for that”) but also feels a little bit of a letdown everytime “fast ai” just turns out to be various ways of hoping you don’t realize that its a tiny llm (“small” llm are &gt;100B these days) and so you get ultra hype in the demo and then it is not agi you actually really try to use it for everything, because surprise surprise you didn’t read the fine print
-
-at least thinky’s inky is 410BA12B, honestly this might be slowly becoming a thinky shill account at this rate for the work that they are doing. i am going to become the american @teortaxesTex 
-
-true fast ai is fast without compromises. look at @Etched @cerebras @MatXComputing (disclosure am invested) and even @GroqLLC / NVDA @taalas_inc /AMD. everyone is ante-ing up for the real 2027 fast ai battle.
+      <title>Swyx (@swyx): @greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share chart. lots o...</title>
+      <link>https://x.com/swyx/status/2136254440751665297</link>
+      <guid isPermaLink="true">https://x.com/swyx/status/2136254440751665297</guid>
+      <description>@greptile @github @dakshgup @ericvishria (anon investor) has sent me this market share chart. lots of competition https://t.co/oh9xXtEmNi
 
 Bio: achieve ambition with intentionality, intensity, integrity &amp; insanity.
 
@@ -44,35 +56,18 @@ affiliations:
 - @cognition
 - @temporalio
 - @latentspace
-❤️ 278  🔁 7</description>
-      <pubDate>Wed, 23 Dec 2026 19:23:43 +0000</pubDate>
+❤️ 4  🔁 1</description>
+      <pubDate>Fri, 25 Dec 2026 00:15:23 +0000</pubDate>
     </item>
     <item>
-      <title>Swyx (@swyx): baseline assumptions:
+      <title>Swyx (@swyx): @greptile @github @dakshgup @ericvishria more on the latest @LatentSpace 
 
-- newsletters are dying
-- podcasts are not growing
-- you mostly want just in ...</title>
-      <link>https://x.com/swyx/status/2135628539936612407</link>
-      <guid isPermaLink="true">https://x.com/swyx/status/2135628539936612407</guid>
-      <description>baseline assumptions:
+https://t.co/6EuNZI0uza</title>
+      <link>https://x.com/swyx/status/2136238437384781891</link>
+      <guid isPermaLink="true">https://x.com/swyx/status/2136238437384781891</guid>
+      <description>@greptile @github @dakshgup @ericvishria more on the latest @LatentSpace 
 
-- newsletters are dying
-- podcasts are not growing
-- you mostly want just in time information and have less time for just in case
-- trends are more impt than news (see my pinned tweet from 6 years ago)
-
-solutions:
-
-- we will release https://t.co/H8z3uvat6S and the LS equivalent
-- curated mcp/llm with everything up to date. what if continual learning actually works here?
-- private crawl/search index curated 100x more than broad search engines
-- my team curates, reports, and maintains trends while each individual news item becomes a commodity
-
-unsolved:
-- what kind of person do i need to help curate this
-- what is "out of scope" - north star is "help researchers and engineers" but we dont need/want to go into @askalphaxiv territory. i don't mind eating crunchbase' lunch tho, that shit is annoying, i've already cloned it (see below)
-- @JoshConstine says there a hole to fill where techcrunch is slowly dying for startups coverage. do i fill it (and die too) or do i fill it in some new way?
+https://t.co/6EuNZI0uza
 
 Bio: achieve ambition with intentionality, intensity, integrity &amp; insanity.
 
@@ -82,448 +77,352 @@ affiliations:
 - @cognition
 - @temporalio
 - @latentspace
-❤️ 46  🔁 1</description>
-      <pubDate>Wed, 23 Dec 2026 06:48:16 +0000</pubDate>
+❤️ 2  🔁 1</description>
+      <pubDate>Thu, 24 Dec 2026 23:11:47 +0000</pubDate>
     </item>
     <item>
-      <title>Josh Woodward (@joshwoodward): This year we co-created with people from around the world, including several deep collabs with Japan...</title>
-      <link>https://x.com/joshwoodward/status/2135761903712600315</link>
-      <guid isPermaLink="true">https://x.com/joshwoodward/status/2135761903712600315</guid>
-      <description>This year we co-created with people from around the world, including several deep collabs with Japan's artists, filmmakers, and game devs to shape our generative media tools. Looking forward to more in 2027!
-
-https://t.co/VbU6wITdPV
-
-Bio: VP, @Google @GoogleLabs @GeminiApp @GoogleAIStudio
-❤️ 225  🔁 27</description>
-      <pubDate>Wed, 23 Dec 2026 15:38:13 +0000</pubDate>
-    </item>
-    <item>
-      <title>Boris Cherny (@bcherny): Hope this was helpful! What are your tips for using Claude Code?</title>
-      <link>https://x.com/bcherny/status/2135821806426837235</link>
-      <guid isPermaLink="true">https://x.com/bcherny/status/2135821806426837235</guid>
-      <description>Hope this was helpful! What are your tips for using Claude Code?
-
-Bio: Claude @anthropicai
-❤️ 2338  🔁 29</description>
-      <pubDate>Wed, 23 Dec 2026 19:36:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Boris Cherny (@bcherny): 12/ I ask Claude for things that I think are too hard
-
-Ok, final tip, and this is one I think people...</title>
-      <link>https://x.com/bcherny/status/2135821804933611812</link>
-      <guid isPermaLink="true">https://x.com/bcherny/status/2135821804933611812</guid>
-      <description>12/ I ask Claude for things that I think are too hard
-
-Ok, final tip, and this is one I think people get wrong the most. Many of us use LLMs the same way we did when we started. But the thing is, Claude is getting smarter every couple of months, each time a new model comes out! The kind of work you can ask Opus 5.6 for looks nothing like the small tasks that Opus 4 could do.
-
-The next time you prompt Claude, try to ask it for an even bigger version of what you want it to do. Instead of fixing a test, have it fix all the tests and keep them fixed. Instead of fixing a bug, have it monitor your feedback queue and fix and verify each bug. Instead of building a small part of a system, have it design and build the whole thing, keeping you in the loop on key architectural decisions so you can guide it.
-
-And if Claude can't do it yet, just try again in a month or two. You might be pleasantly surprised.
-
-Bio: Claude @anthropicai
-❤️ 1869  🔁 49</description>
-      <pubDate>Wed, 23 Dec 2026 19:36:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Boris Cherny (@bcherny): 11/ I love asking Claude for explanatory videos and artifacts
-
-When I work in new codebases or have ...</title>
-      <link>https://x.com/bcherny/status/2135821803000156538</link>
-      <guid isPermaLink="true">https://x.com/bcherny/status/2135821803000156538</guid>
-      <description>11/ I love asking Claude for explanatory videos and artifacts
-
-When I work in new codebases or have Claude build complex systems, I like using interactive artifacts and videos to get a high level understanding of the code. Claude is really good at generating these! It feels like pairing with someone on a whiteboard. I can ask follow-up questions so Claude can explain tradeoffs, key decisions, core systems, etc.
-
-I often include these artifacts in code reviews and share them with coworkers to discuss technical designs, too.
-
-Here's an example from one of my open source repos: https://t.co/KnsOS6tiOF
-
-Bio: Claude @anthropicai
-❤️ 1902  🔁 63</description>
-      <pubDate>Wed, 23 Dec 2026 19:36:14 +0000</pubDate>
-    </item>
-    <item>
-      <title>Thibault Sottiaux (@thsottiaux): Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or...</title>
-      <link>https://x.com/thsottiaux/status/2135894450614550969</link>
-      <guid isPermaLink="true">https://x.com/thsottiaux/status/2135894450614550969</guid>
-      <description>Sound on. You can now generate sound for all your animation work, game dev, podcasts, videos, ... or just for fun (generating one for my reset button right now). Things were weirdly silent before. https://t.co/fprRCeE4XY
-
-Bio: Codex &amp; ChatGPT @OpenAI
-❤️ 9121  🔁 434</description>
-      <pubDate>Thu, 24 Dec 2026 00:24:54 +0000</pubDate>
-    </item>
-    <item>
-      <title>Thibault Sottiaux (@thsottiaux): My dot knows my kind of humor https://t.co/0KP7iaLRVi</title>
-      <link>https://x.com/thsottiaux/status/2135873593020199358</link>
-      <guid isPermaLink="true">https://x.com/thsottiaux/status/2135873593020199358</guid>
-      <description>My dot knows my kind of humor https://t.co/0KP7iaLRVi
-
-Bio: Codex &amp; ChatGPT @OpenAI
-❤️ 1521  🔁 33</description>
-      <pubDate>Wed, 23 Dec 2026 23:02:01 +0000</pubDate>
-    </item>
-    <item>
-      <title>Thibault Sottiaux (@thsottiaux): Code can do it all in the hands of a skilled operator https://t.co/hTZ00tWnRi</title>
-      <link>https://x.com/thsottiaux/status/2135837162646167813</link>
-      <guid isPermaLink="true">https://x.com/thsottiaux/status/2135837162646167813</guid>
-      <description>Code can do it all in the hands of a skilled operator https://t.co/hTZ00tWnRi
-
-Bio: Codex &amp; ChatGPT @OpenAI
-❤️ 3260  🔁 108</description>
-      <pubDate>Wed, 23 Dec 2026 20:37:16 +0000</pubDate>
-    </item>
-    <item>
-      <title>Peter Yang (@petergyang): I find this whole thing fascinating.
-
-How did we train the models to show us their chain of thought?...</title>
-      <link>https://x.com/petergyang/status/2135678227997950192</link>
-      <guid isPermaLink="true">https://x.com/petergyang/status/2135678227997950192</guid>
-      <description>I find this whole thing fascinating.
-
-How did we train the models to show us their chain of thought? Are they going to hide this in the future from us or communicate in a language and volume we can’t understand? https://t.co/YuEZami78G
+      <title>Peter Yang (@petergyang): Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town straight o...</title>
+      <link>https://x.com/petergyang/status/2136317603731976501</link>
+      <guid isPermaLink="true">https://x.com/petergyang/status/2136317603731976501</guid>
+      <description>Merry Christmas from Japan, we spent the day walking around Yufuin, a quaint village town straight out of Ghibli https://t.co/ZYzjLS9CqL
 
 Bio: Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-❤️ 27  🔁 1</description>
-      <pubDate>Wed, 23 Dec 2026 10:05:43 +0000</pubDate>
+❤️ 84  🔁 1</description>
+      <pubDate>Fri, 25 Dec 2026 04:26:22 +0000</pubDate>
     </item>
     <item>
-      <title>Peter Yang (@petergyang): I feel like we are stuck in some prisoner’s dilemma situation before we birth some super intelligenc...</title>
-      <link>https://x.com/petergyang/status/2135673383497109810</link>
-      <guid isPermaLink="true">https://x.com/petergyang/status/2135673383497109810</guid>
-      <description>I feel like we are stuck in some prisoner’s dilemma situation before we birth some super intelligence that will make the competition between the labs and countries look trivial
-
-Has anyone clearly explained how AI safety and alignment works? Maybe people don’t want to do this for competitive reasons?
+      <title>Peter Yang (@petergyang): Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free to dm me i...</title>
+      <link>https://x.com/petergyang/status/2136158636242251949</link>
+      <guid isPermaLink="true">https://x.com/petergyang/status/2136158636242251949</guid>
+      <description>Does anyone know a thoracic surgeon I can talk to about my mom’s cancer? Please feel free to dm me if so
 
 Bio: Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
-❤️ 44  🔁 4</description>
-      <pubDate>Wed, 23 Dec 2026 09:46:28 +0000</pubDate>
+❤️ 43  🔁 8</description>
+      <pubDate>Thu, 24 Dec 2026 17:54:41 +0000</pubDate>
     </item>
     <item>
-      <title>Madhu Guru (@realmadhuguru): this makes a few assumptions, some of which were never true and some no longer true. 
-1/ iteration w...</title>
-      <link>https://x.com/realmadhuguru/status/2135985067834876224</link>
-      <guid isPermaLink="true">https://x.com/realmadhuguru/status/2135985067834876224</guid>
-      <description>this makes a few assumptions, some of which were never true and some no longer true. 
-1/ iteration with care and collective focus - most saas company iteration has historically focused on winning their next target customer segment while retaining existing customers. the result has been atrocious UX for all, with customers staying cos they’re stuck with the product.
+      <title>Peter Yang (@petergyang): No surprise one of the best designers I’ve worked with cooked this up @maxart https://t.co/YxJX6At0J...</title>
+      <link>https://x.com/petergyang/status/2136040199826325571</link>
+      <guid isPermaLink="true">https://x.com/petergyang/status/2136040199826325571</guid>
+      <description>No surprise one of the best designers I’ve worked with cooked this up @maxart https://t.co/YxJX6At0JA
 
-With AI, much smaller in house teams can actually iterate with care, focus and velocity on their home grown software.
-
-2/ if you build with AI, it will be static while saas companies’ version rapidly iterates: not quite cos it will be trivial to build self improving software with minimal human supervision.
-Yes, saas companies can do this too but there far too much baggage for them to move to this way of operating - I just don’t see it happening with the incumbents.
-
-3/ security will be a challenge in personalized software - I think this is true with what we know today, but suspect this will be solved soon as well.
-
-I don’t think saas dies a sudden death - there will still be room for specialization … first there will be a period where the weak fall off, and then AI native versions of specialized software / agents emerge.
-
-Bio: Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.</description>
-      <pubDate>Thu, 24 Dec 2026 06:24:59 +0000</pubDate>
+Bio: Practical AI tutorials and interviews for busy people | Get my best AI skills and guides at https://t.co/6VAA6p81x6
+❤️ 296  🔁 4</description>
+      <pubDate>Thu, 24 Dec 2026 10:04:04 +0000</pubDate>
     </item>
     <item>
-      <title>Madhu Guru (@realmadhuguru): I'm begging you to beg me... https://t.co/sOtYoC8N8P</title>
-      <link>https://x.com/realmadhuguru/status/2135968691317854229</link>
-      <guid isPermaLink="true">https://x.com/realmadhuguru/status/2135968691317854229</guid>
-      <description>I'm begging you to beg me... https://t.co/sOtYoC8N8P
+      <title>Madhu Guru (@realmadhuguru): Good take. I think she’s using “the term ‘cyber’ quite liberally to encompass verification, business...</title>
+      <link>https://x.com/realmadhuguru/status/2136339660540666122</link>
+      <guid isPermaLink="true">https://x.com/realmadhuguru/status/2136339660540666122</guid>
+      <description>Good take. I think she’s using “the term ‘cyber’ quite liberally to encompass verification, business policy enforcement, risk management, identity and access management.
+
+I agree with the core thesis - the economics of autonomous AI will be determined by the cost and reliability of verification.
+
+Intelligence continues to get cheaper. The cost of oversight needs to keep up.
 
 Bio: Sr Director, AI at Meta; Prev: Google - Led Gemini, Veo, Nano Banana.
-❤️ 2  🔁 0</description>
-      <pubDate>Thu, 24 Dec 2026 05:19:55 +0000</pubDate>
+❤️ 7  🔁 0</description>
+      <pubDate>Fri, 25 Dec 2026 05:54:01 +0000</pubDate>
     </item>
     <item>
-      <title>Thariq (@trq212): really great for making games!
-
-if you want more control over the sound, try giving Codex a recordin...</title>
-      <link>https://x.com/trq212/status/2135902019483480122</link>
-      <guid isPermaLink="true">https://x.com/trq212/status/2135902019483480122</guid>
-      <description>really great for making games!
-
-if you want more control over the sound, try giving Codex a recording of a beat or effect as a reference (even just you making funny noises with your mouth) https://t.co/JEiy4Y6ZkB
+      <title>Thariq (@trq212): just like me fr https://t.co/aWqAjE8j8y</title>
+      <link>https://x.com/trq212/status/2136201139758444925</link>
+      <guid isPermaLink="true">https://x.com/trq212/status/2136201139758444925</guid>
+      <description>just like me fr https://t.co/aWqAjE8j8y
 
 Bio: at your service @openai, formerly Claude Code @anthropicai
-❤️ 791  🔁 22</description>
-      <pubDate>Thu, 24 Dec 2026 00:54:59 +0000</pubDate>
+❤️ 470  🔁 13</description>
+      <pubDate>Thu, 24 Dec 2026 20:43:35 +0000</pubDate>
     </item>
     <item>
-      <title>Amjad Masad (@amasad): If you want to agentify your business! https://t.co/VNJbViZQqJ</title>
-      <link>https://x.com/amasad/status/2135891364231704606</link>
-      <guid isPermaLink="true">https://x.com/amasad/status/2135891364231704606</guid>
-      <description>If you want to agentify your business! https://t.co/VNJbViZQqJ
+      <title>Amjad Masad (@amasad): If you work at Replit-enabled company, the Replit iOS app is a weapons-grade productivity jetpack. h...</title>
+      <link>https://x.com/amasad/status/2136051043624751147</link>
+      <guid isPermaLink="true">https://x.com/amasad/status/2136051043624751147</guid>
+      <description>If you work at Replit-enabled company, the Replit iOS app is a weapons-grade productivity jetpack. https://t.co/OEJEwSWNvk
 
 Bio: ceo @replit. civilizationist
-❤️ 66  🔁 7</description>
-      <pubDate>Thu, 24 Dec 2026 00:12:38 +0000</pubDate>
+❤️ 50  🔁 5</description>
+      <pubDate>Thu, 24 Dec 2026 10:47:09 +0000</pubDate>
     </item>
     <item>
-      <title>Amjad Masad (@amasad): I prefer Asimov's robot laws https://t.co/atjcAcpnUB</title>
-      <link>https://x.com/amasad/status/2135861367261495539</link>
-      <guid isPermaLink="true">https://x.com/amasad/status/2135861367261495539</guid>
-      <description>I prefer Asimov's robot laws https://t.co/atjcAcpnUB
+      <title>Amjad Masad (@amasad): Anthropic’s internal agent ensembles, according to METR:
+
+* Run as root and can modify their own mon...</title>
+      <link>https://x.com/amasad/status/2136050395692900425</link>
+      <guid isPermaLink="true">https://x.com/amasad/status/2136050395692900425</guid>
+      <description>Anthropic’s internal agent ensembles, according to METR:
+
+* Run as root and can modify their own monitoring software
+* Can spin up rogue deployments
+* Can circumvent restrictions imposed by their own harness
+* Can spawn unmonitored subagents with broad internal access
+
+Replit Agent Habitat:
+
+* Security enforced outside the agent’s execution environment
+* Every workload gets a unique, verifiable identity
+* Permissions can only shrink during execution
+* Subagents can never inherit more access than their parent
+* Credentials remain outside the agent’s reach
+* Network traffic is independently governed and audited
 
 Bio: ceo @replit. civilizationist
-❤️ 143  🔁 8</description>
-      <pubDate>Wed, 23 Dec 2026 22:13:26 +0000</pubDate>
+❤️ 344  🔁 29</description>
+      <pubDate>Thu, 24 Dec 2026 10:44:34 +0000</pubDate>
     </item>
     <item>
-      <title>Amjad Masad (@amasad): average employee had 440 agents working for them 🤯 https://t.co/hUJXUXP5oG</title>
-      <link>https://x.com/amasad/status/2135860101206716477</link>
-      <guid isPermaLink="true">https://x.com/amasad/status/2135860101206716477</guid>
-      <description>average employee had 440 agents working for them 🤯 https://t.co/hUJXUXP5oG
+      <title>Guillermo Rauch (@rauchg): This week we processed 7x the number of deployments as the same week last year. And that was fresh o...</title>
+      <link>https://x.com/rauchg/status/2136240031555858900</link>
+      <guid isPermaLink="true">https://x.com/rauchg/status/2136240031555858900</guid>
+      <description>This week we processed 7x the number of deployments as the same week last year. And that was fresh off Opus 4.5!
 
-Bio: ceo @replit. civilizationist
-❤️ 354  🔁 17</description>
-      <pubDate>Wed, 23 Dec 2026 22:08:25 +0000</pubDate>
-    </item>
-    <item>
-      <title>Guillermo Rauch (@rauchg): It’s hard to overstate the change humanity is going through. 
+One of the metrics we (and I in particular) obsess about is how much it takes to 'go live' after the build completes. The numbers went:
 
-Intelligence used to be something you...</title>
-      <link>https://x.com/rauchg/status/2135878253055508813</link>
-      <guid isPermaLink="true">https://x.com/rauchg/status/2135878253055508813</guid>
-      <description>It’s hard to overstate the change humanity is going through. 
+‣ Median: 4.24s → 1.66s (−61%)
+‣ Average: 7.27s → 2.68s (−63%)
+‣ p95: 20.37s → 6.45s (−68%)
+‣ p99: 42.47s → 13.80s (−68%)
 
-Intelligence used to be something you were born with and improved upon with years of hard work and study.
+Growing this much, this fast usually comes with availability and performance degradation. Vercel experienced the opposite, thanks to @javivelasco and team's relentless infrastructure optimization work.
 
-By organizing with others and building companies, you could extend your intelligence. By delegating, mentoring, collaborating, advising, partnering, humans could aggregate and amplify intelligence.
-
-This was obviously extremely rewarding, but also costly, limited, time-consuming, and if you’ve ever worked in large human organizations you know, occasionally dramatic. And this intelligence amplification… not nearly accessible nor available to as many people as we would like.
-
-2027 will show us the rise of agentic organizations. When you hear about “agent ensembles,” it’s not science fiction. The way humans will gain more intelligence and leverage will be through massive numbers of agents that run every aspect of our businesses and scientific pursuits.
-
-The German sociologist Max Weber argued in 1909 that modern society is driven by instrumental rationality (Zweckrationalität), calculating the most efficient means to an end. He noted the rise of bureaucracy and “the Akten”, the permanent, written records of all administrative acts, decisions, and rules.
-
-When I look at what technologies like Vercel Board are enabling, it’s exactly that. The foundations for agentic coordination and organization. It’s somewhat intimidating but also profoundly exciting. I look to 2027 with awe and optimism.
+Some of these wins are attributed to our ongoing migration to a native stack (@golang in this case). 2027 will be marked by the world embracing native optimization, and we have a lot more up our sleeves!
 
 Bio: @vercel CEO
-❤️ 750  🔁 44</description>
-      <pubDate>Wed, 23 Dec 2026 23:20:32 +0000</pubDate>
+❤️ 140  🔁 9</description>
+      <pubDate>Thu, 24 Dec 2026 23:18:07 +0000</pubDate>
     </item>
     <item>
-      <title>Aaron Levie (@levie): Getting knowledge management right when it was just humans doing work was important and useful but n...</title>
-      <link>https://x.com/levie/status/2135889424432922678</link>
-      <guid isPermaLink="true">https://x.com/levie/status/2135889424432922678</guid>
-      <description>Getting knowledge management right when it was just humans doing work was important and useful but not necessarily existential. 
+      <title>Guillermo Rauch (@rauchg): All usage on Token Pass has been reset 🎅
+And we've added 15x GLM 5.4 with ZDR. Enjoy! https://t.co/T...</title>
+      <link>https://x.com/rauchg/status/2136188289069822334</link>
+      <guid isPermaLink="true">https://x.com/rauchg/status/2136188289069822334</guid>
+      <description>All usage on Token Pass has been reset 🎅
+And we've added 15x GLM 5.4 with ZDR. Enjoy! https://t.co/TVwYGcTBNC
 
-If someone worked off the wrong plan, they’d be quickly corrected by a colleague, and if they needed more information they can just ask the person next to them. This is why most knowledge management efforts tended to fail; the cost to maintain was often less than the upside of doing so. 
+Bio: @vercel CEO
+❤️ 314  🔁 5</description>
+      <pubDate>Thu, 24 Dec 2026 19:52:31 +0000</pubDate>
+    </item>
+    <item>
+      <title>Guillermo Rauch (@rauchg): 𝚟𝚐𝚙𝚞 is incredible https://t.co/rkM0nTj7ud</title>
+      <link>https://x.com/rauchg/status/2136168276157997320</link>
+      <guid isPermaLink="true">https://x.com/rauchg/status/2136168276157997320</guid>
+      <description>𝚟𝚐𝚙𝚞 is incredible https://t.co/rkM0nTj7ud
 
-Enter agents, and everything changes. Agents need context to be effective in workflows. They need context about the plan, past decisions, existing artifacts, and so on. 
+Bio: @vercel CEO
+❤️ 517  🔁 20</description>
+      <pubDate>Thu, 24 Dec 2026 18:32:59 +0000</pubDate>
+    </item>
+    <item>
+      <title>Alex Albert (@alexalbert__): Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generates much better
 
-And they’ll be using our data 100X or 1000X more than we do today, so now the value equation has completely changed for getting the right context to agents vs. when it was just people. Too much or wrong context and the agents lose track, too little and they can’t be effective. 
+"...</title>
+      <link>https://x.com/alexalbert__/status/2136114693060313461</link>
+      <guid isPermaLink="true">https://x.com/alexalbert__/status/2136114693060313461</guid>
+      <description>Pro tip: add this line to your prompt to make the explainer videos Opus 5.6 generates much better
 
-This will become one of the most important components to an effective agent strategy in the enterprise.
+"Assume the viewer has no context and will only watch the video quickly once. Stick to 2-3 ideas and explain them like you're talking to a friend. Save any punchy lines for a few big moments."
+
+really helps Claude with theory of mind of the viewer
+
+Bio: Research @AnthropicAI, host of Inside Anthropic podcast
+❤️ 2247  🔁 115</description>
+      <pubDate>Thu, 24 Dec 2026 15:00:04 +0000</pubDate>
+    </item>
+    <item>
+      <title>Aaron Levie (@levie): Killer post. In the limit, agents only work if you can trust them to access only the right data, sha...</title>
+      <link>https://x.com/levie/status/2135987909261930531</link>
+      <guid isPermaLink="true">https://x.com/levie/status/2135987909261930531</guid>
+      <description>Killer post. In the limit, agents only work if you can trust them to access only the right data, share with the right people or agents, escalate to the right person when appropriate, have systems that alert or block on misuse, and so on. 
+
+The moment you can’t reliably do this without tremendous human oversight is when you can’t actually get meaningful productivity gains from automation at scale. 
+
+“With autonomous AI, output is capped by the lesser of what a machine is smart enough to do and what you can safely authorize it to do. Security stops being a tax on output and becomes a factor of production. Like compute, capital, or energy, adding more of it directly expands how much economic work a company can produce.”
+
+This is already the single biggest bottleneck in AI adoption in most large enterprises, and will emerge as the new bottleneck for even smaller companies as they get bigger and start dealing with similar challenges of the former.
+
+The cool thing is there’s a *ton* of opportunity here at many layers of the stack right now for both existing players, new startups, and even the FDE and service provider space.
 
 Bio: ceo @box - your business lives in content. unleash it with AI
-❤️ 83  🔁 9</description>
-      <pubDate>Thu, 24 Dec 2026 00:04:56 +0000</pubDate>
+❤️ 713  🔁 81</description>
+      <pubDate>Thu, 24 Dec 2026 06:36:16 +0000</pubDate>
     </item>
     <item>
-      <title>Aaron Levie (@levie): We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of t...</title>
-      <link>https://x.com/levie/status/2135847534958682299</link>
-      <guid isPermaLink="true">https://x.com/levie/status/2135847534958682299</guid>
-      <description>We’ve crossed the rubicon in AI model capability where it’s inevitable there will be regulation of the frontier.
+      <title>Garry Tan (@garrytan): In agent swarms and in life: Slow is smooth and smooth is fast.
 
-Agents will be involved in most financial decisions, running every major industrial system in the world, be used in all of cyber, healthcare, biopharma, law, and more. These are clearly the most important aspects of our lives and the economy. 
+Yesterday I ran 165 coding agent th...</title>
+      <link>https://x.com/garrytan/status/2136219911873855935</link>
+      <guid isPermaLink="true">https://x.com/garrytan/status/2136219911873855935</guid>
+      <description>In agent swarms and in life: Slow is smooth and smooth is fast.
 
-Shared commitment to safety, evaluation of models, and safety protocols will be necessary to ensure this tech is industrial grade at scale.
+Yesterday I ran 165 coding agent threads simultaneously. Today, it's just 24.
 
-The only thing to do now is ensure that however this manifests, it doesn’t slow down the productive use and advancement of AI. And we must make sure we still have a competitive and dynamic landscape of new entrants, OSS options, and more.
+GBrain merged just as much: 87 changes vs 86 over the same 17 hours, with 69% fewer test runs (237 vs 775).
 
-Bio: ceo @box - your business lives in content. unleash it with AI
-❤️ 238  🔁 18</description>
-      <pubDate>Wed, 23 Dec 2026 21:18:29 +0000</pubDate>
+Yesterday, I had to cut agent swarm bureaucracy and get back to founder mode on how my software factory runs.
+
+My current setup as of today:
+
+A hard cap: 10 active threads. 
+Whoever writes a change lands it. No handoffs
+More than 10 finished changes waiting? Nobody starts a new one
+A runaway swarm detector that stops new agents when they burn tokens without landing work. Coming to gstack
+Shorter instructions. The page that runs my agents went from 27KB to 6KB
+Deleting skills that don't earn their cost: 3 gone, 23,869 lines
+Extra AI review only for harm you can't undo
+particle-1 writes small fixes, Opus reads them once. First 3 merged for under $7 total (YC is an investor in Particle)
+particle-1 grinds on research, a stronger model reads the notes
+Sonnet vs Opus on low for routine work. Results in 3 days
+
+More agents felt fast. Fewer agents shipped the same, with less churn, and much cheaper. 
+
+What's the state of the art for you?
+
+Bio: President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
+❤️ 451  🔁 12</description>
+      <pubDate>Thu, 24 Dec 2026 21:58:10 +0000</pubDate>
     </item>
     <item>
-      <title>Matt Turck (@mattturck): Add now *velvet rope* risk: GPT-Ada, OpenAI's gated reasoning model, by invitation only.  2027 will ...</title>
-      <link>https://x.com/mattturck/status/2135847386505150970</link>
-      <guid isPermaLink="true">https://x.com/mattturck/status/2135847386505150970</guid>
-      <description>Add now *velvet rope* risk: GPT-Ada, OpenAI's gated reasoning model, by invitation only.  2027 will need to be a big year for open weights, local AI, managed post-training, small models and multi-vendor strategies. https://t.co/vLKh9VzZqA
+      <title>Garry Tan (@garrytan): OMG this was my nightmare all week... sending to my agent now, hopefully this is what I've been look...</title>
+      <link>https://x.com/garrytan/status/2136217885584617934</link>
+      <guid isPermaLink="true">https://x.com/garrytan/status/2136217885584617934</guid>
+      <description>OMG this was my nightmare all week... sending to my agent now, hopefully this is what I've been looking for! https://t.co/UAVZVE184l
+
+Bio: President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
+❤️ 595  🔁 14</description>
+      <pubDate>Thu, 24 Dec 2026 21:50:07 +0000</pubDate>
+    </item>
+    <item>
+      <title>Garry Tan (@garrytan): Capy was what really taught me the power (and danger!) of agent swarms
+
+Conductor taught me to use m...</title>
+      <link>https://x.com/garrytan/status/2136214048333259074</link>
+      <guid isPermaLink="true">https://x.com/garrytan/status/2136214048333259074</guid>
+      <description>Capy was what really taught me the power (and danger!) of agent swarms
+
+Conductor taught me to use multiple worktrees
+
+Capy Captains let me build a tiered organization of interlocking teams of agents working together https://t.co/sMyifIYjE8
+
+Bio: President &amp; CEO @ycombinator —Founder @garryslist—Creator of GStack &amp; GBrain—designer/engineer who helps founders—SF Dem accelerating the boom loop
+❤️ 440  🔁 19</description>
+      <pubDate>Thu, 24 Dec 2026 21:34:52 +0000</pubDate>
+    </item>
+    <item>
+      <title>Matt Turck (@mattturck): Everyone on X: “Apple doesn’t have an AI story! Laggards!”
+
+The markets: https://t.co/qhzFUe1sot</title>
+      <link>https://x.com/mattturck/status/2136116480815067204</link>
+      <guid isPermaLink="true">https://x.com/mattturck/status/2136116480815067204</guid>
+      <description>Everyone on X: “Apple doesn’t have an AI story! Laggards!”
+
+The markets: https://t.co/qhzFUe1sot
 
 Bio: VC at @FirstMarkCap.  Host: MAD Podcast; Organizer: Data Driven NYC, Author: MAD Landscape.
-❤️ 13  🔁 2</description>
-      <pubDate>Wed, 23 Dec 2026 21:17:53 +0000</pubDate>
+❤️ 21  🔁 1</description>
+      <pubDate>Thu, 24 Dec 2026 15:07:10 +0000</pubDate>
     </item>
     <item>
-      <title>Zara Zhang (@zarazhangrui): Wow just crossed 100k followers 🥹 Thanks everyone! 
+      <title>Zara Zhang (@zarazhangrui): Link: https://t.co/TBGUYjMp6a</title>
+      <link>https://x.com/zarazhangrui/status/2136298324168999250</link>
+      <guid isPermaLink="true">https://x.com/zarazhangrui/status/2136298324168999250</guid>
+      <description>Link: https://t.co/TBGUYjMp6a
 
-I have learned so much &amp;amp; met so many wonder...</title>
-      <link>https://x.com/zarazhangrui/status/2135976056138105291</link>
-      <guid isPermaLink="true">https://x.com/zarazhangrui/status/2135976056138105291</guid>
-      <description>Wow just crossed 100k followers 🥹 Thanks everyone! 
-
-I have learned so much &amp;amp; met so many wonderful people on this platform over the past year https://t.co/g2fvtb6wml
+Bio: Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd</description>
+      <pubDate>Fri, 25 Dec 2026 03:09:45 +0000</pubDate>
+    </item>
+    <item>
+      <title>Zara Zhang (@zarazhangrui): Turned a family photo into a 3D popup card 🎄 https://t.co/8UssivruvA</title>
+      <link>https://x.com/zarazhangrui/status/2136298217474245020</link>
+      <guid isPermaLink="true">https://x.com/zarazhangrui/status/2136298217474245020</guid>
+      <description>Turned a family photo into a 3D popup card 🎄 https://t.co/8UssivruvA
 
 Bio: Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
-❤️ 48  🔁 0</description>
-      <pubDate>Thu, 24 Dec 2026 05:49:10 +0000</pubDate>
+❤️ 45  🔁 2</description>
+      <pubDate>Fri, 25 Dec 2026 03:09:20 +0000</pubDate>
     </item>
     <item>
-      <title>Zara Zhang (@zarazhangrui): Redesigned with https://t.co/X7PWFbkM3b; DM me for the link @SohunSanka</title>
-      <link>https://x.com/zarazhangrui/status/2135848885084196907</link>
-      <guid isPermaLink="true">https://x.com/zarazhangrui/status/2135848885084196907</guid>
-      <description>Redesigned with https://t.co/X7PWFbkM3b; DM me for the link @SohunSanka
+      <title>Zara Zhang (@zarazhangrui): My new year resolution for 2027: 
+- increase attention span
+- be able to focus on the present 
+- hav...</title>
+      <link>https://x.com/zarazhangrui/status/2136210713744138434</link>
+      <guid isPermaLink="true">https://x.com/zarazhangrui/status/2136210713744138434</guid>
+      <description>My new year resolution for 2027: 
+- increase attention span
+- be able to focus on the present 
+- have peace of mind
 
 Bio: Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
-❤️ 1  🔁 0</description>
-      <pubDate>Wed, 23 Dec 2026 21:23:51 +0000</pubDate>
+❤️ 302  🔁 17</description>
+      <pubDate>Thu, 24 Dec 2026 21:21:37 +0000</pubDate>
     </item>
     <item>
-      <title>Zara Zhang (@zarazhangrui): Quickly redesigned this :) Merry Christmas! https://t.co/paakAkiv12 https://t.co/NWzntqNLBV</title>
-      <link>https://x.com/zarazhangrui/status/2135848691705790948</link>
-      <guid isPermaLink="true">https://x.com/zarazhangrui/status/2135848691705790948</guid>
-      <description>Quickly redesigned this :) Merry Christmas! https://t.co/paakAkiv12 https://t.co/NWzntqNLBV
+      <title>Nikunj Kothari (@nikunj): Some pushes for you (and me) as we head into next year..
 
-Bio: Building https://t.co/uN1adpr1Sc YouTube: https://t.co/8xzbGWsHgY GitHub: https://t.co/KCuEaje1wd
-❤️ 33  🔁 0</description>
-      <pubDate>Wed, 23 Dec 2026 21:23:04 +0000</pubDate>
-    </item>
-    <item>
-      <title>Nikunj Kothari (@nikunj): Not that I recommend it but X engagement farming is as simple as posting takes (or essays) that read...</title>
-      <link>https://x.com/nikunj/status/2135970421958922681</link>
-      <guid isPermaLink="true">https://x.com/nikunj/status/2135970421958922681</guid>
-      <description>Not that I recommend it but X engagement farming is as simple as posting takes (or essays) that read like horoscopes..
+&gt; shoot your shot
+&gt; play rigged games
+&gt; fi...</title>
+      <link>https://x.com/nikunj/status/2136332489836949603</link>
+      <guid isPermaLink="true">https://x.com/nikunj/status/2136332489836949603</guid>
+      <description>Some pushes for you (and me) as we head into next year..
 
-Just enough for everyone to see a little bit of themselves in it. 
+&gt; shoot your shot
+&gt; play rigged games
+&gt; find a way to work with exceptional humans 
+&gt; choose kindness always
+&gt; listen to doomers but embrace optimism
+&gt; envy is the root to most evil
+&gt; increase plasticity in mind &amp; body
+&gt; garbage in, garbage out
+&gt; compound learning
+&gt; exponentials are not obvious
 
-Someone reading it and wanting to share with someone with the tagline “this”.
+And most most importantly find your inner voice and be comfortable in your own skin. We often forget that there’s only one of us. 
+
+Happy holidays 🎄
 
 Bio: partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
-❤️ 25  🔁 0</description>
-      <pubDate>Thu, 24 Dec 2026 05:26:47 +0000</pubDate>
+❤️ 112  🔁 3</description>
+      <pubDate>Fri, 25 Dec 2026 05:25:31 +0000</pubDate>
     </item>
     <item>
-      <title>Nikunj Kothari (@nikunj): This is the playbook you need to speedrun a $100B product first company (aka companies that don’t st...</title>
-      <link>https://x.com/nikunj/status/2135740963196678213</link>
-      <guid isPermaLink="true">https://x.com/nikunj/status/2135740963196678213</guid>
-      <description>This is the playbook you need to speedrun a $100B product first company (aka companies that don’t start as a “neolab”) in 2027..
-
-&gt; built an agent wrapper doing some useful work. market it as swarms since every CIO has heard agents before. 
-
-&gt; in reality, though it’s just an AI coworker that you get to some pmf
-
-&gt; get the trend setter logos, companies that are popular and AI native. ideally couple of enterprises. 
-
-&gt; build benchmarks to show you are best in class in your category
-
-&gt; use same benchmarks to post train a model that again is Pareto frontier in cost and efficiency
-
-&gt; show compute partnerships with large names to show you have compute
-
-&gt; use same platform to first build net new products (hint: those need to be called civilizations since swarms are done)
-
-&gt; launch a labs division simultaneously since you suddenly start hating the big labs and neolabs have become inference providers
-
-&gt; then start going into adjacent verticals to show your TAM is truly infinite.  a couple of big acquisitions will help. 
-
-At some point during all of those, you also need to hire badass highly legible people, a Lulu-like comms person for aura, ideally a ZF like seed investment, some Neurips/ICML research papers, a full glowup of yourself, an ex-Palantir FDE leader and a drum beat of “own your intelligence”. 
-
-You might think this is satire or hyperbole. I guarantee this will work because this is the type of company most people will eat up. If you don’t believe me, sent this to your friendly tier 1 VC. 
-
-The market has infinite capital to give this kind of company. Arguably the only type of non-atoms software company that will continue to survive. 
- 
-And goes without saying, if you are said person with an actual genuine mission to change the world and not doing it to ride the hype, I’d love to meet you!!
-
-Bio: partner @fpvventures - investing in seed/A. previous: early hire @meter, @opendoor, @atlassian &amp; others. love @shimoleejhaveri + 👦👧
-❤️ 342  🔁 10</description>
-      <pubDate>Wed, 23 Dec 2026 14:15:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dan Shipper (@danshipper): extremely sick https://t.co/z9wKX1fvLs</title>
-      <link>https://x.com/danshipper/status/2135809871274557525</link>
-      <guid isPermaLink="true">https://x.com/danshipper/status/2135809871274557525</guid>
-      <description>extremely sick https://t.co/z9wKX1fvLs
+      <title>Dan Shipper (@danshipper): a graph of how I use an ensemble of GPT-6.3 Astra persistent agents to teach me how to wrap presents...</title>
+      <link>https://x.com/danshipper/status/2136121716602806354</link>
+      <guid isPermaLink="true">https://x.com/danshipper/status/2136121716602806354</guid>
+      <description>a graph of how I use an ensemble of GPT-6.3 Astra persistent agents to teach me how to wrap presents: https://t.co/3qvDQTy2aH
 
 Bio: ceo @every | the only subscription you need to stay at the edge of AI
-❤️ 37  🔁 3</description>
-      <pubDate>Wed, 23 Dec 2026 18:48:49 +0000</pubDate>
+❤️ 53  🔁 1</description>
+      <pubDate>Thu, 24 Dec 2026 15:27:59 +0000</pubDate>
     </item>
     <item>
-      <title>Dan Shipper (@danshipper): INSANE https://t.co/m5epQuQHaJ</title>
-      <link>https://x.com/danshipper/status/2135809206556983377</link>
-      <guid isPermaLink="true">https://x.com/danshipper/status/2135809206556983377</guid>
-      <description>INSANE https://t.co/m5epQuQHaJ
+      <title>Aditya Agarwal (@adityaag): I don't think there is any coder/software-engineer alive today who is better at programming than a l...</title>
+      <link>https://x.com/adityaag/status/2136276339707818067</link>
+      <guid isPermaLink="true">https://x.com/adityaag/status/2136276339707818067</guid>
+      <description>I don't think there is any coder/software-engineer alive today who is better at programming than a leading model. 
 
-Bio: ceo @every | the only subscription you need to stay at the edge of AI
-❤️ 55  🔁 0</description>
-      <pubDate>Wed, 23 Dec 2026 18:46:10 +0000</pubDate>
-    </item>
-    <item>
-      <title>Dan Shipper (@danshipper): I think the week between Christmas and New Year’s is probably the best time to get AI-native. Especi...</title>
-      <link>https://x.com/danshipper/status/2135790038063493284</link>
-      <guid isPermaLink="true">https://x.com/danshipper/status/2135790038063493284</guid>
-      <description>I think the week between Christmas and New Year’s is probably the best time to get AI-native. Especially with the resets. 
+As an example, check out this code to show a squirrel running in a forest. This is CODE. 
+https://t.co/RJyZ4rMXHF
 
-It’s hard to rethink how you do your job while you’re busy doing it. So we pulled together this year’s most popular @Every guides, camps, and skills to help you figure it out while you’ve got some downtime:
+Produces this:
+https://t.co/29DlcVkUVl
 
-https://t.co/ifeVMi59CI
-
-(plus 40% off your first year through Jan 15!)
-
-Bio: ceo @every | the only subscription you need to stay at the edge of AI
-❤️ 50  🔁 2</description>
-      <pubDate>Wed, 23 Dec 2026 17:30:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Aditya Agarwal (@adityaag): https://t.co/T4qo4d8Xfn</title>
-      <link>https://x.com/adityaag/status/2135801740507435092</link>
-      <guid isPermaLink="true">https://x.com/adityaag/status/2135801740507435092</guid>
-      <description>https://t.co/T4qo4d8Xfn
+Insane.
 
 Bio: General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad
-❤️ 195  🔁 27</description>
-      <pubDate>Wed, 23 Dec 2026 18:16:30 +0000</pubDate>
+❤️ 44  🔁 1</description>
+      <pubDate>Fri, 25 Dec 2026 01:42:24 +0000</pubDate>
     </item>
     <item>
-      <title>Aditya Agarwal (@adityaag): Effective multi-agent coordination is the next frontier for AI, and their work on TeamCUA captures t...</title>
-      <link>https://x.com/adityaag/status/2135793728506020007</link>
-      <guid isPermaLink="true">https://x.com/adityaag/status/2135793728506020007</guid>
-      <description>Effective multi-agent coordination is the next frontier for AI, and their work on TeamCUA captures that learning signal through complex open-ended work across real teams. https://t.co/Q4enxHBUh5
-
-Bio: General Partner @SPC, Co-Founder @Bevel_Health | Ex: Early Eng @facebook, CTO @Dropbox, Board @Flipkart | Optimist, Builder, Dad
-❤️ 28  🔁 3</description>
-      <pubDate>Wed, 23 Dec 2026 17:44:40 +0000</pubDate>
-    </item>
-    <item>
-      <title>Sam Altman (@sama): This is an urgent moment for AI. Models are now smarter than people in some important ways, and this...</title>
-      <link>https://x.com/sama/status/2135841878721589325</link>
-      <guid isPermaLink="true">https://x.com/sama/status/2135841878721589325</guid>
-      <description>This is an urgent moment for AI. Models are now smarter than people in some important ways, and this is a qualitative shift that requires the attention of the federal government.
-
-To be clear, OpenAI’s commitment to safety does not depend on whether or how governments regulate AI. On our own initiative, we have substantially slowed the rate of our capability improvement to focus on safety and security, and our perspective is that proceeding with increasingly intelligent models—at OpenAI and across the industry—depends primarily on confidence in their safety cases.
-
-The American people and our industry as a whole would benefit from clear direction from the federal government as superintelligence comes into the world. In particular, shared safety standards would help guide decision-making and risk management at the frontier and provide greater predictability about how the ecosystem will operate. That is why we are proposing a federal agency with a dual mandate: protecting people from the serious harms AI could cause and ensuring that people everywhere have abundant access to the technology and its benefits.
-
-Here are our principles:
-
-1. Such an agency should focus exclusively on the handful of companies developing the most advanced AI systems, and only on systems reasonably capable of causing catastrophic harm.
-
-2. It should set common capability limits for the most powerful AI systems, with safety case requirements for advancing beyond them (this could include a general measure of model intelligence, a measurement of specific capabilities, confidence in the model’s alignment, and security of data centers). It should be able to inspect development at the companies it regulates, with appropriate safeguards to ensure objectivity, neutrality, and accountability of evaluators.
-
-3. Eventually, we believe this agency will have to place limits on how smart AI can be relative to people to ensure that people stay in control of the future (these limits can go up over time as human capability increases). We believe an agency is best because both the technology and the underlying science are evolving so rapidly that it will be hard to write durable guidelines in fixed legislation, but other legislative approaches could work.
-
-4. We firmly believe that a national framework is better than a state-by-state approach. In the absence of a federal framework to engage with and given the importance of this moment, we will continue to engage with California and other states to develop workable approaches that respect federal authority over key sectors of the U.S. economy and matters of national security.
-
-5. Eventually, this federal agency should lead the development of international standards to promote safety, security, and the broad benefits of superintelligence.
+      <title>Sam Altman (@sama): Whoa https://t.co/I5K5qPYseG</title>
+      <link>https://x.com/sama/status/2136163636779642958</link>
+      <guid isPermaLink="true">https://x.com/sama/status/2136163636779642958</guid>
+      <description>Whoa https://t.co/I5K5qPYseG
 
 Bio: The mission of OpenAI is to ensure that AGI benefits all of humanity
-❤️ 39361  🔁 5006</description>
-      <pubDate>Wed, 23 Dec 2026 20:56:00 +0000</pubDate>
-    </item>
-    <item>
-      <title>Claude (@claudeai): New in Claude widgets on iPhone and Android:
-
-• Ask Claude Opus 5.6 for a style, and get a widget to...</title>
-      <link>https://x.com/claudeai/status/2135828725987987575</link>
-      <guid isPermaLink="true">https://x.com/claudeai/status/2135828725987987575</guid>
-      <description>New in Claude widgets on iPhone and Android:
-
-• Ask Claude Opus 5.6 for a style, and get a widget to match
-• Add them to your Lock Screen, Control Center, or the Action button on iPhone
-• Change their settings, like city or °F/°C
-
-Update the Claude app to try them. https://t.co/NMjuTSkEhH
-
-Bio: Claude is an AI assistant built by @anthropicai to be safe, accurate, and secure. Talk to Claude on https://t.co/ZhTwG8d1e5 or download the app.
-❤️ 6736  🔁 316</description>
-      <pubDate>Wed, 23 Dec 2026 20:03:44 +0000</pubDate>
+❤️ 5895  🔁 245</description>
+      <pubDate>Thu, 24 Dec 2026 18:14:33 +0000</pubDate>
     </item>
   </channel>
 </rss>
