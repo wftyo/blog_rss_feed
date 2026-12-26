@@ -4,19 +4,17 @@
     <title>Follow Builders — Podcasts</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI podcasts tracked by follow-builders</description>
-    <lastBuildDate>Fri, 25 Dec 2026 06:28:21 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 06:26:46 +0000</lastBuildDate>
     <item>
-      <title>[Latent Space] The Death of Human Code Review? — Greptile CEO Daksh Gupta</title>
-      <link>https://www.youtube.com/@LatentSpacePod</link>
-      <guid isPermaLink="true">https://www.youtube.com/@LatentSpacePod</guid>
-      <description>PMF is absolutely, like, ephemeral and rented, and it's not, it's not an owned thing. Like, you can lose it at any point.
+      <title>[No Priors] What's Next in AI for 2027? RSI, Biology, Robotics &amp;amp; Cybersecurity</title>
+      <link>https://www.youtube.com/watch?v=mWmSEsssR9Y</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=mWmSEsssR9Y</guid>
+      <description>Speaker 1 | 00:00 - 00:11
+99% of the population will largely be unaffected by AI. It'll be useful. It'll be a fun tool. It'll be an AI assistant that will do stuff for them, but it won't be, like, a fundamental change to how they do things for life. And then I think there's 1% that will be massively accelerated.
 
-We do about 2% of all pull requests on GitHub every day today and, uh, serve 10,000 companies: Nvidia, Coinbase, Scale. I think something like 10% of GDP growth last year was inference.
-
-Like, single-digit percentage of GDP growth last year was file read-to-cache write [laughs]. You have to delete the product constantly. Every insight is a depreciating asset.
-
-Every time you...</description>
-      <pubDate>Thu, 24 Dec 2026 19:22:22 +0000</pubDate>
+Speaker 2 | 00:11 - 00:26
+The distance between, like, full leverage and the average user or non user of AI is only gonna get larger. I actually think this is very exciting because to so...</description>
+      <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
     </item>
   </channel>
 </rss>
