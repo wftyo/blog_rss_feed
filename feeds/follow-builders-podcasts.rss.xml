@@ -4,19 +4,14 @@
     <title>Follow Builders — Podcasts</title>
     <link>https://github.com/zarazhangrui/follow-builders</link>
     <description>AI podcasts tracked by follow-builders</description>
-    <lastBuildDate>Sun, 27 Dec 2026 06:26:48 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 06:37:18 +0000</lastBuildDate>
     <item>
-      <title>[Latent Space] Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO</title>
-      <link>https://www.youtube.com/@LatentSpacePod</link>
-      <guid isPermaLink="true">https://www.youtube.com/@LatentSpacePod</guid>
-      <description>Models actually know when they're cheating, like they represent the concept of cheating really crisply. There's information that's privileged in the activations.
-
-Even if it didn't cheat in the rollout, it was thinking about it in some sense Yeah. Hey, listeners. We hope you had a very merry Christmas.
-
-Unfortunately, AI doesn't take holidays like humans do, and there's just a lot of news around alignment and safety, security, and monitoring of agents this week.
-
-And so we wanted to use this epi...</description>
-      <pubDate>Sat, 26 Dec 2026 23:44:20 +0000</pubDate>
+      <title>[Unsupervised Learning] Ep 100: The State of Compute With Sail CEO Neil Movva</title>
+      <link>https://www.youtube.com/@RedpointAI</link>
+      <guid isPermaLink="true">https://www.youtube.com/@RedpointAI</guid>
+      <description>Speaker 1 | 00:00 - 00:25
+This is where you had to credit NVIDIA's role in the ecosystem. NVIDIA knows that economies of scale that go to cloud compute would generally favor the hyperscalers and their associates as an anthropic of an AI, just sucking up all the supply in the world. They would, given the chance. NVIDIA wants a healthy, diverse ecosystem of people who can buy their chips. Because they play the five or ten year game as opposed to the one year game, they have explicitly allocated mo...</description>
+      <pubDate>Thu, 17 Dec 2026 13:55:47 +0000</pubDate>
     </item>
   </channel>
 </rss>
